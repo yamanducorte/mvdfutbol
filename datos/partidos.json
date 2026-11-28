@@ -28890,7 +28890,7 @@
   ]
  },
  "678": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Sub14 Torneo Clausura",
   "partidos": [
    {
@@ -29905,63 +29905,63 @@
     "fecha": "2026-11-28T10:00:00",
     "local": "Paysandú",
     "visita": "Nacional",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92832/"
    },
    {
     "fecha": "2026-11-28T10:30:00",
     "local": "Liverpool",
     "visita": "M.C.Torque",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92829/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Boston River",
     "visita": "Defensor Sp",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 4,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92823/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Bella Vista",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 6,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92826/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Racing",
     "visita": "Juventud",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92835/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Rentistas",
     "visita": "Wanderers",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92838/"
    },
    {
     "fecha": "2026-11-28T12:00:00",
     "local": "Dep. Maldonado",
     "visita": "Albion",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92844/"
    },
    {
@@ -29976,7 +29976,7 @@
   ]
  },
  "679": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Sub15 Torneo Clausura",
   "partidos": [
    {
@@ -30991,78 +30991,78 @@
     "fecha": "2026-11-28T08:00:00",
     "local": "Paysandú",
     "visita": "Nacional",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 4,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92807/"
    },
    {
     "fecha": "2026-11-28T08:30:00",
     "local": "Liverpool",
     "visita": "M.C.Torque",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92804/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Boston River",
     "visita": "Defensor Sp",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 5,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92798/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Bella Vista",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92801/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Racing",
     "visita": "Juventud",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92810/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Rentistas",
     "visita": "Wanderers",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92813/"
    },
    {
     "fecha": "2026-11-28T10:00:00",
     "local": "Dep. Maldonado",
     "visita": "Albion",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92819/"
    },
    {
     "fecha": "2026-11-28T13:00:00",
     "local": "River Plate",
     "visita": "Danubio",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 5,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92816/"
    }
   ]
  },
  "680": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Sub16 Torneo Clausura",
   "partidos": [
    {
@@ -32077,78 +32077,78 @@
     "fecha": "2026-11-28T10:30:00",
     "local": "M.C.Torque",
     "visita": "Liverpool",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 4,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92779/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Defensor Sp",
     "visita": "Boston River",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92773/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Peñarol",
     "visita": "Bella Vista",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92776/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Juventud",
     "visita": "Racing",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92785/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Wanderers",
     "visita": "Rentistas",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92788/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Danubio",
     "visita": "River Plate",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92791/"
    },
    {
     "fecha": "2026-11-28T11:30:00",
     "local": "Albion",
     "visita": "Dep. Maldonado",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92794/"
    },
    {
     "fecha": "2026-11-28T12:00:00",
     "local": "Nacional",
     "visita": "Paysandú",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 6,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92782/"
    }
   ]
  },
  "681": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Sub17 Torneo Clausura",
   "partidos": [
    {
@@ -33163,78 +33163,78 @@
     "fecha": "2026-11-28T08:30:00",
     "local": "M.C.Torque",
     "visita": "Liverpool",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92754/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Defensor Sp",
     "visita": "Boston River",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 4,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92748/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Peñarol",
     "visita": "Bella Vista",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 4,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92751/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Juventud",
     "visita": "Racing",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92760/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Wanderers",
     "visita": "Rentistas",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92763/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Danubio",
     "visita": "River Plate",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 5,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92766/"
    },
    {
     "fecha": "2026-11-28T09:30:00",
     "local": "Albion",
     "visita": "Dep. Maldonado",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 6,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92769/"
    },
    {
     "fecha": "2026-11-28T10:00:00",
     "local": "Nacional",
     "visita": "Paysandú",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92757/"
    }
   ]
  },
  "682": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Sub19 Torneo Clausura",
   "partidos": [
    {
@@ -34303,9 +34303,9 @@
     "fecha": "2026-11-28T08:00:00",
     "local": "Nacional",
     "visita": "Paysandú",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92735/"
    }
   ]
@@ -36552,7 +36552,7 @@
   ]
  },
  "705": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "B1 COPA DE ORO Sub17 Segunda Fase",
   "partidos": [
    {
@@ -37207,9 +37207,9 @@
     "fecha": "2026-11-28T11:00:00",
     "local": "La Luz",
     "visita": "Miramar Misiones",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92908/"
    },
    {
@@ -37225,42 +37225,42 @@
     "fecha": "2026-11-28T11:00:00",
     "local": "Estudiantes del Plata",
     "visita": "Oriental",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92917/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Progreso",
     "visita": "Durazno F.C.",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92920/"
    },
    {
     "fecha": "2026-11-28T13:00:00",
     "local": "Terremoto",
     "visita": "Plaza Colonia",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92905/"
    },
    {
     "fecha": "2026-11-28T13:00:00",
     "local": "Tacuarembó",
     "visita": "Salto",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92914/"
    }
   ]
  },
  "706": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "B1 COPA DE ORO Sub19 Segunda Fase",
   "partidos": [
    {
@@ -37915,9 +37915,9 @@
     "fecha": "2026-11-28T09:00:00",
     "local": "La Luz",
     "visita": "Miramar Misiones",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 4,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92889/"
    },
    {
@@ -37933,36 +37933,36 @@
     "fecha": "2026-11-28T09:00:00",
     "local": "Estudiantes del Plata",
     "visita": "Oriental",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 4,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92898/"
    },
    {
     "fecha": "2026-11-28T09:00:00",
     "local": "Progreso",
     "visita": "Durazno F.C.",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92901/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Terremoto",
     "visita": "Plaza Colonia",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92886/"
    },
    {
     "fecha": "2026-11-28T11:00:00",
     "local": "Tacuarembó",
     "visita": "Salto",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92895/"
    }
   ]
@@ -39663,7 +39663,7 @@
   ]
  },
  "727": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "1era Div Serie Campeonato 2026 Fem",
   "partidos": [
    {
@@ -39759,7 +39759,7 @@
   ]
  },
  "728": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "Sub19 A Serie Campeonato 2026 Fem",
   "partidos": [
    {
