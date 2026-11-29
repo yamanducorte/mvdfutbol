@@ -34311,7 +34311,7 @@
   ]
  },
  "702": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "B1 COPA DE ORO Sub14 Segunda Fase",
   "partidos": [
    {
@@ -34966,36 +34966,36 @@
     "fecha": "2026-11-29T13:00:00",
     "local": "Miramar Misiones",
     "visita": "La Luz",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 4,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92965/"
    },
    {
     "fecha": "2026-11-29T13:00:00",
     "local": "Cerrito",
     "visita": "Fénix",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92968/"
    },
    {
     "fecha": "2026-11-29T13:00:00",
     "local": "Oriental",
     "visita": "Estudiantes del Plata",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92974/"
    },
    {
     "fecha": "2026-11-29T13:00:00",
     "local": "Durazno F.C.",
     "visita": "Progreso",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92977/"
    },
    {
@@ -35019,7 +35019,7 @@
   ]
  },
  "703": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "B1 COPA DE ORO Sub15 Segunda Fase",
   "partidos": [
    {
@@ -35671,63 +35671,63 @@
     "link_fuente": "https://lamovidaonline.net/event/88676/"
    },
    {
+    "fecha": "2026-11-29T09:00:00",
+    "local": "Durazno F.C.",
+    "visita": "Progreso",
+    "goles_local": 0,
+    "goles_visita": 4,
+    "jugado": true,
+    "link_fuente": "https://lamovidaonline.net/event/92958/"
+   },
+   {
     "fecha": "2026-11-29T11:00:00",
     "local": "Miramar Misiones",
     "visita": "La Luz",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92946/"
    },
    {
     "fecha": "2026-11-29T11:00:00",
     "local": "Cerrito",
     "visita": "Fénix",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 10,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92949/"
    },
    {
     "fecha": "2026-11-29T11:00:00",
     "local": "Oriental",
     "visita": "Estudiantes del Plata",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 11,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92955/"
-   },
-   {
-    "fecha": "2026-11-29T11:00:00",
-    "local": "Durazno F.C.",
-    "visita": "Progreso",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
-    "link_fuente": "https://lamovidaonline.net/event/92958/"
    },
    {
     "fecha": "2026-11-29T13:00:00",
     "local": "Plaza Colonia",
     "visita": "Terremoto",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 7,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92943/"
    },
    {
     "fecha": "2026-11-29T13:00:00",
     "local": "Salto",
     "visita": "Tacuarembó",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 4,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92952/"
    }
   ]
  },
  "704": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "B1 COPA DE ORO Sub16 Segunda Fase",
   "partidos": [
    {
@@ -36499,55 +36499,55 @@
     "fecha": "2026-11-29T09:00:00",
     "local": "Miramar Misiones",
     "visita": "La Luz",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92927/"
    },
    {
     "fecha": "2026-11-29T09:00:00",
     "local": "Cerrito",
     "visita": "Fénix",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92930/"
    },
    {
     "fecha": "2026-11-29T09:00:00",
     "local": "Oriental",
     "visita": "Estudiantes del Plata",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 4,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92936/"
-   },
-   {
-    "fecha": "2026-11-29T09:00:00",
-    "local": "Durazno F.C.",
-    "visita": "Progreso",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
-    "link_fuente": "https://lamovidaonline.net/event/92939/"
    },
    {
     "fecha": "2026-11-29T11:00:00",
     "local": "Plaza Colonia",
     "visita": "Terremoto",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92924/"
    },
    {
     "fecha": "2026-11-29T11:00:00",
     "local": "Salto",
     "visita": "Tacuarembó",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92933/"
+   },
+   {
+    "fecha": "2026-11-29T11:00:00",
+    "local": "Durazno F.C.",
+    "visita": "Progreso",
+    "goles_local": 1,
+    "goles_visita": 2,
+    "jugado": true,
+    "link_fuente": "https://lamovidaonline.net/event/92939/"
    }
   ]
  },
