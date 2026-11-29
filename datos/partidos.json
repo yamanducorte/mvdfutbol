@@ -36382,8 +36382,8 @@
     "fecha": "2026-11-15T09:00:00",
     "local": "Progreso",
     "visita": "Estudiantes del Plata",
-    "goles_local": 2,
-    "goles_visita": 1,
+    "goles_local": 3,
+    "goles_visita": 0,
     "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/92085/"
    },
@@ -39958,7 +39958,7 @@
     "link_fuente": "https://lamovidaonline.net/event/91321/"
    },
    {
-    "fecha": "2026-11-25T19:00:00",
+    "fecha": "2026-11-30T19:00:00",
     "local": "Nacional",
     "visita": "Danubio",
     "goles_local": null,
@@ -39967,16 +39967,7 @@
     "link_fuente": "https://lamovidaonline.net/event/91324/"
    },
    {
-    "fecha": "2026-11-29T09:00:00",
-    "local": "Danubio",
-    "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
-    "link_fuente": "https://lamovidaonline.net/event/91327/"
-   },
-   {
-    "fecha": "2026-11-29T10:15:00",
+    "fecha": "2026-12-03T19:00:00",
     "local": "Fénix",
     "visita": "Villa Teresa",
     "goles_local": null,
@@ -39985,7 +39976,16 @@
     "link_fuente": "https://lamovidaonline.net/event/91330/"
    },
    {
-    "fecha": "2026-11-29T11:30:00",
+    "fecha": "2026-12-03T20:15:00",
+    "local": "Danubio",
+    "visita": "Peñarol",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/91327/"
+   },
+   {
+    "fecha": "2026-12-04T19:00:00",
     "local": "Liverpool",
     "visita": "River Plate",
     "goles_local": null,
@@ -40108,24 +40108,6 @@
     "link_fuente": "https://lamovidaonline.net/event/91383/"
    },
    {
-    "fecha": "2026-11-22T09:00:00",
-    "local": "River Plate",
-    "visita": "Boston River",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
-    "link_fuente": "https://lamovidaonline.net/event/91386/"
-   },
-   {
-    "fecha": "2026-11-22T10:15:00",
-    "local": "Danubio",
-    "visita": "Liverpool B",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
-    "link_fuente": "https://lamovidaonline.net/event/91389/"
-   },
-   {
     "fecha": "2026-11-29T09:00:00",
     "local": "Boston River",
     "visita": "Danubio",
@@ -40142,6 +40124,24 @@
     "goles_visita": null,
     "jugado": false,
     "link_fuente": "https://lamovidaonline.net/event/91395/"
+   },
+   {
+    "fecha": "2026-12-03T19:30:00",
+    "local": "River Plate",
+    "visita": "Boston River",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/91386/"
+   },
+   {
+    "fecha": "2026-12-03T21:00:00",
+    "local": "Danubio",
+    "visita": "Liverpool B",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/91389/"
    }
   ]
  },
@@ -40204,24 +40204,6 @@
     "link_fuente": "https://lamovidaonline.net/event/91414/"
    },
    {
-    "fecha": "2026-11-22T12:00:00",
-    "local": "Juventud",
-    "visita": "Villa Teresa",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
-    "link_fuente": "https://lamovidaonline.net/event/91417/"
-   },
-   {
-    "fecha": "2026-11-22T14:00:00",
-    "local": "Nacional Blanco",
-    "visita": "Liverpool N",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
-    "link_fuente": "https://lamovidaonline.net/event/91420/"
-   },
-   {
     "fecha": "2026-11-29T12:00:00",
     "local": "Villa Teresa",
     "visita": "Nacional Blanco",
@@ -40238,6 +40220,24 @@
     "goles_visita": null,
     "jugado": false,
     "link_fuente": "https://lamovidaonline.net/event/91426/"
+   },
+   {
+    "fecha": "2026-12-04T19:15:00",
+    "local": "Nacional Blanco",
+    "visita": "Liverpool N",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/91420/"
+   },
+   {
+    "fecha": "2026-12-04T21:00:00",
+    "local": "Juventud",
+    "visita": "Villa Teresa",
+    "goles_local": 3,
+    "goles_visita": 0,
+    "jugado": true,
+    "link_fuente": "https://lamovidaonline.net/event/91417/"
    }
   ]
  },
