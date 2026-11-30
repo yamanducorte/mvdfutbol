@@ -40837,5 +40837,29 @@
     "link_fuente": "https://lamovidaonline.net/event/92677/"
    }
   ]
+ },
+ "749": {
+  "estado": "sin_empezar",
+  "nombre": "Liga AUF Finales 2026",
+  "partidos": [
+   {
+    "fecha": "2026-12-03T20:00:00",
+    "local": "Liverpool",
+    "visita": "Peñarol",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93071/"
+   },
+   {
+    "fecha": "2026-12-06T19:00:00",
+    "local": "Peñarol",
+    "visita": "Liverpool",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93074/"
+   }
+  ]
  }
 }
