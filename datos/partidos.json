@@ -39961,9 +39961,9 @@
     "fecha": "2026-11-30T19:00:00",
     "local": "Nacional",
     "visita": "Danubio",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 5,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/91324/"
    },
    {

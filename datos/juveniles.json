@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T13:21:33+00:00",
+ "generado": "2026-12-01T01:50:14+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -42073,6 +42073,49 @@
    "orden_categoria": 90,
    "tabla": [
     {
+     "equipo": "Nacional",
+     "pj": 12,
+     "g": 10,
+     "e": 1,
+     "p": 1,
+     "gf": 48,
+     "gc": 15,
+     "dg": 33,
+     "pts": 31,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Cerro",
+       "marcador": "3-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "River Plate",
+       "marcador": "5-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Liverpool",
+       "marcador": "4-3",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "3-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Danubio",
+       "marcador": "5-2",
+       "fecha": "2026-11-30"
+      }
+     ]
+    },
+    {
      "equipo": "Liverpool",
      "pj": 12,
      "g": 9,
@@ -42159,49 +42202,6 @@
      ]
     },
     {
-     "equipo": "Nacional",
-     "pj": 11,
-     "g": 9,
-     "e": 1,
-     "p": 1,
-     "gf": 43,
-     "gc": 13,
-     "dg": 30,
-     "pts": 28,
-     "forma": [
-      {
-       "r": "V",
-       "rival": "River Plate",
-       "marcador": "8-0",
-       "fecha": "2026-10-18"
-      },
-      {
-       "r": "V",
-       "rival": "Cerro",
-       "marcador": "3-0",
-       "fecha": "2026-10-25"
-      },
-      {
-       "r": "V",
-       "rival": "River Plate",
-       "marcador": "5-0",
-       "fecha": "2026-11-01"
-      },
-      {
-       "r": "V",
-       "rival": "Liverpool",
-       "marcador": "4-3",
-       "fecha": "2026-11-08"
-      },
-      {
-       "r": "V",
-       "rival": "Fénix",
-       "marcador": "3-1",
-       "fecha": "2026-11-15"
-      }
-     ]
-    },
-    {
      "equipo": "Villa Teresa",
      "pj": 11,
      "g": 5,
@@ -42246,21 +42246,15 @@
     },
     {
      "equipo": "Danubio",
-     "pj": 10,
+     "pj": 11,
      "g": 5,
      "e": 0,
-     "p": 5,
-     "gf": 17,
-     "gc": 33,
-     "dg": -16,
+     "p": 6,
+     "gf": 19,
+     "gc": 38,
+     "dg": -19,
      "pts": 15,
      "forma": [
-      {
-       "r": "D",
-       "rival": "Peñarol",
-       "marcador": "0-8",
-       "fecha": "2026-09-27"
-      },
       {
        "r": "V",
        "rival": "Villa del Cerro",
@@ -42284,6 +42278,12 @@
        "rival": "Fénix",
        "marcador": "1-0",
        "fecha": "2026-11-08"
+      },
+      {
+       "r": "D",
+       "rival": "Nacional",
+       "marcador": "2-5",
+       "fecha": "2026-11-30"
       }
      ]
     },
@@ -42462,6 +42462,15 @@
    ],
    "ultimos_resultados": [
     {
+     "fecha": "2026-11-30T19:00:00",
+     "local": "Nacional",
+     "visita": "Danubio",
+     "goles_local": 5,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91324/"
+    },
+    {
      "fecha": "2026-11-22T10:00:00",
      "local": "Fénix",
      "visita": "Peñarol",
@@ -42559,27 +42568,9 @@
      "goles_visita": 0,
      "jugado": true,
      "link_fuente": "https://lamovidaonline.net/event/91294/"
-    },
-    {
-     "fecha": "2026-10-25T12:00:00",
-     "local": "Fénix",
-     "visita": "Villa del Cerro",
-     "goles_local": 3,
-     "goles_visita": 0,
-     "jugado": true,
-     "link_fuente": "https://lamovidaonline.net/event/80691/"
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-11-30T19:00:00",
-     "local": "Nacional",
-     "visita": "Danubio",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91324/"
-    },
     {
      "fecha": "2026-12-03T19:00:00",
      "local": "Fénix",
@@ -42662,7 +42653,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 47,
+   "jugados": 48,
    "programados": 57,
    "calculada": true,
    "suma_de": [
@@ -42685,6 +42676,43 @@
    "estado": "en_curso",
    "orden_categoria": 90,
    "tabla": [
+    {
+     "equipo": "Nacional",
+     "pj": 4,
+     "g": 4,
+     "e": 0,
+     "p": 0,
+     "gf": 17,
+     "gc": 6,
+     "dg": 11,
+     "pts": 12,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "River Plate",
+       "marcador": "5-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Liverpool",
+       "marcador": "4-3",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "3-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Danubio",
+       "marcador": "5-2",
+       "fecha": "2026-11-30"
+      }
+     ]
+    },
     {
      "equipo": "Peñarol",
      "pj": 4,
@@ -42719,37 +42747,6 @@
        "rival": "Fénix",
        "marcador": "4-0",
        "fecha": "2026-11-22"
-      }
-     ]
-    },
-    {
-     "equipo": "Nacional",
-     "pj": 3,
-     "g": 3,
-     "e": 0,
-     "p": 0,
-     "gf": 12,
-     "gc": 4,
-     "dg": 8,
-     "pts": 9,
-     "forma": [
-      {
-       "r": "V",
-       "rival": "River Plate",
-       "marcador": "5-0",
-       "fecha": "2026-11-01"
-      },
-      {
-       "r": "V",
-       "rival": "Liverpool",
-       "marcador": "4-3",
-       "fecha": "2026-11-08"
-      },
-      {
-       "r": "V",
-       "rival": "Fénix",
-       "marcador": "3-1",
-       "fecha": "2026-11-15"
       }
      ]
     },
@@ -42823,13 +42820,13 @@
     },
     {
      "equipo": "Danubio",
-     "pj": 2,
+     "pj": 3,
      "g": 1,
      "e": 0,
-     "p": 1,
-     "gf": 1,
-     "gc": 8,
-     "dg": -7,
+     "p": 2,
+     "gf": 3,
+     "gc": 13,
+     "dg": -10,
      "pts": 3,
      "forma": [
       {
@@ -42843,6 +42840,12 @@
        "rival": "Fénix",
        "marcador": "1-0",
        "fecha": "2026-11-08"
+      },
+      {
+       "r": "D",
+       "rival": "Nacional",
+       "marcador": "2-5",
+       "fecha": "2026-11-30"
       }
      ]
     },
@@ -42910,6 +42913,15 @@
     }
    ],
    "ultimos_resultados": [
+    {
+     "fecha": "2026-11-30T19:00:00",
+     "local": "Nacional",
+     "visita": "Danubio",
+     "goles_local": 5,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91324/"
+    },
     {
      "fecha": "2026-11-22T10:00:00",
      "local": "Fénix",
@@ -43012,15 +43024,6 @@
    ],
    "proximos_partidos": [
     {
-     "fecha": "2026-11-30T19:00:00",
-     "local": "Nacional",
-     "visita": "Danubio",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91324/"
-    },
-    {
      "fecha": "2026-12-03T19:00:00",
      "local": "Fénix",
      "visita": "Villa Teresa",
@@ -43102,7 +43105,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 11,
+   "jugados": 12,
    "programados": 21,
    "id": 734
   },
