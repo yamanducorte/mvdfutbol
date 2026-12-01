@@ -40861,5 +40861,125 @@
     "link_fuente": "https://lamovidaonline.net/event/93074/"
    }
   ]
+ },
+ "750": {
+  "estado": "sin_empezar",
+  "nombre": "2026 Juveniles A Semifinales Sub19",
+  "partidos": [
+   {
+    "fecha": "2026-12-04T18:00:00",
+    "local": "Albion",
+    "visita": "Peñarol",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93199/"
+   },
+   {
+    "fecha": "2026-12-09T18:00:00",
+    "local": "Peñarol",
+    "visita": "Albion",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93202/"
+   }
+  ]
+ },
+ "751": {
+  "estado": "sin_empezar",
+  "nombre": "2026 Juveniles A Semifinales Sub17",
+  "partidos": [
+   {
+    "fecha": "2026-12-05T08:30:00",
+    "local": "Boston River",
+    "visita": "Peñarol",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93192/"
+   },
+   {
+    "fecha": "2026-12-12T08:30:00",
+    "local": "Peñarol",
+    "visita": "Boston River",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93195/"
+   }
+  ]
+ },
+ "752": {
+  "estado": "sin_empezar",
+  "nombre": "2026 Juveniles A Semifinales Sub16",
+  "partidos": [
+   {
+    "fecha": "2026-12-06T08:30:00",
+    "local": "Nacional",
+    "visita": "Boston River",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93206/"
+   },
+   {
+    "fecha": "2026-12-12T00:00:00",
+    "local": "Boston River",
+    "visita": "Nacional",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93209/"
+   }
+  ]
+ },
+ "753": {
+  "estado": "sin_empezar",
+  "nombre": "2026 Juveniles A Semifinales Sub15",
+  "partidos": [
+   {
+    "fecha": "2026-12-05T18:00:00",
+    "local": "M.C.Torque",
+    "visita": "Nacional",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93213/"
+   },
+   {
+    "fecha": "2026-12-12T00:00:00",
+    "local": "Nacional",
+    "visita": "M.C.Torque",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93216/"
+   }
+  ]
+ },
+ "754": {
+  "estado": "sin_empezar",
+  "nombre": "2026 Juveniles A Semifinales Sub14",
+  "partidos": [
+   {
+    "fecha": "2026-12-04T08:30:00",
+    "local": "Peñarol",
+    "visita": "Danubio",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93220/"
+   },
+   {
+    "fecha": "2026-12-09T17:00:00",
+    "local": "Danubio",
+    "visita": "Peñarol",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93223/"
+   }
+  ]
  }
 }
