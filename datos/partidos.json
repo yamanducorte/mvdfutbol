@@ -40839,16 +40839,16 @@
   ]
  },
  "749": {
-  "estado": "sin_empezar",
+  "estado": "en_curso",
   "nombre": "Liga AUF Finales 2026",
   "partidos": [
    {
     "fecha": "2026-12-03T20:00:00",
     "local": "Liverpool",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93071/"
    },
    {

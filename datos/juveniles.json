@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T00:53:40+00:00",
+ "generado": "2026-12-04T04:06:07+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -4934,6 +4934,85 @@
    "jugados": 1,
    "programados": 1,
    "id": 746
+  },
+  {
+   "grupo": "primera",
+   "categoria": "primera",
+   "torneo": "otro",
+   "division": null,
+   "serie": null,
+   "subdivision": null,
+   "fase": null,
+   "nombre": "Liga AUF Finales 2026",
+   "titulo": "Primera División",
+   "titulo_categoria": "Primera División",
+   "estado": "en_curso",
+   "orden_categoria": 10,
+   "tabla": [
+    {
+     "equipo": "Liverpool",
+     "pj": 1,
+     "g": 0,
+     "e": 1,
+     "p": 0,
+     "gf": 1,
+     "gc": 1,
+     "dg": 0,
+     "pts": 1,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Peñarol",
+       "marcador": "1-1",
+       "fecha": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "equipo": "Peñarol",
+     "pj": 1,
+     "g": 0,
+     "e": 1,
+     "p": 0,
+     "gf": 1,
+     "gc": 1,
+     "dg": 0,
+     "pts": 1,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Liverpool",
+       "marcador": "1-1",
+       "fecha": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-12-03T20:00:00",
+     "local": "Liverpool",
+     "visita": "Peñarol",
+     "goles_local": 1,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/93071/"
+    }
+   ],
+   "proximos_partidos": [
+    {
+     "fecha": "2026-12-06T19:00:00",
+     "local": "Peñarol",
+     "visita": "Liverpool",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/93074/"
+    }
+   ],
+   "jugados": 1,
+   "programados": 2,
+   "id": 749
   },
   {
    "grupo": "juveniles",
