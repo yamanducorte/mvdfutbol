@@ -39970,18 +39970,18 @@
     "fecha": "2026-12-03T19:00:00",
     "local": "Fénix",
     "visita": "Villa Teresa",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/91330/"
    },
    {
     "fecha": "2026-12-03T20:15:00",
     "local": "Danubio",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 5,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/91327/"
    },
    {
@@ -40050,7 +40050,7 @@
   ]
  },
  "735": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 AUFI Sub13 Torneo Final Serie A",
   "partidos": [
    {
