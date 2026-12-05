@@ -40887,16 +40887,16 @@
   ]
  },
  "751": {
-  "estado": "sin_empezar",
+  "estado": "en_curso",
   "nombre": "2026 Juveniles A Semifinales Sub17",
   "partidos": [
    {
     "fecha": "2026-12-05T08:30:00",
     "local": "Boston River",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 4,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93192/"
    },
    {

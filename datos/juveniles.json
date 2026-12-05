@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T11:44:22+00:00",
+ "generado": "2026-12-05T20:21:28+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -19911,6 +19911,85 @@
    "jugados": 120,
    "programados": 120,
    "id": 600
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub17",
+   "torneo": "otro",
+   "division": "A",
+   "serie": null,
+   "subdivision": null,
+   "fase": null,
+   "nombre": "2026 Juveniles A Semifinales Sub17",
+   "titulo": "Sub 17 A",
+   "titulo_categoria": "Sub 17",
+   "estado": "en_curso",
+   "orden_categoria": 40,
+   "tabla": [
+    {
+     "equipo": "Boston River",
+     "pj": 1,
+     "g": 1,
+     "e": 0,
+     "p": 0,
+     "gf": 4,
+     "gc": 1,
+     "dg": 3,
+     "pts": 3,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Peñarol",
+       "marcador": "4-1",
+       "fecha": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "equipo": "Peñarol",
+     "pj": 1,
+     "g": 0,
+     "e": 0,
+     "p": 1,
+     "gf": 1,
+     "gc": 4,
+     "dg": -3,
+     "pts": 0,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Boston River",
+       "marcador": "1-4",
+       "fecha": "2026-12-05"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-12-05T08:30:00",
+     "local": "Boston River",
+     "visita": "Peñarol",
+     "goles_local": 4,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/93192/"
+    }
+   ],
+   "proximos_partidos": [
+    {
+     "fecha": "2026-12-12T08:30:00",
+     "local": "Peñarol",
+     "visita": "Boston River",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/93195/"
+    }
+   ],
+   "jugados": 1,
+   "programados": 2,
+   "id": 751
   },
   {
    "grupo": "juveniles",
