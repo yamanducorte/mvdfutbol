@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T20:42:28+00:00",
+ "generado": "2026-12-05T02:41:16+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -42123,6 +42123,49 @@
    "orden_categoria": 90,
    "tabla": [
     {
+     "equipo": "Liverpool",
+     "pj": 13,
+     "g": 10,
+     "e": 2,
+     "p": 1,
+     "gf": 54,
+     "gc": 9,
+     "dg": 45,
+     "pts": 32,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Danubio",
+       "marcador": "8-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Nacional",
+       "marcador": "3-4",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "V",
+       "rival": "Peñarol",
+       "marcador": "1-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "E",
+       "rival": "Villa Teresa",
+       "marcador": "2-2",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "River Plate",
+       "marcador": "5-0",
+       "fecha": "2026-12-04"
+      }
+     ]
+    },
+    {
      "equipo": "Peñarol",
      "pj": 13,
      "g": 10,
@@ -42205,49 +42248,6 @@
        "rival": "Danubio",
        "marcador": "5-2",
        "fecha": "2026-11-30"
-      }
-     ]
-    },
-    {
-     "equipo": "Liverpool",
-     "pj": 12,
-     "g": 9,
-     "e": 2,
-     "p": 1,
-     "gf": 49,
-     "gc": 9,
-     "dg": 40,
-     "pts": 29,
-     "forma": [
-      {
-       "r": "E",
-       "rival": "Villa Teresa",
-       "marcador": "1-1",
-       "fecha": "2026-10-23"
-      },
-      {
-       "r": "V",
-       "rival": "Danubio",
-       "marcador": "8-0",
-       "fecha": "2026-11-01"
-      },
-      {
-       "r": "D",
-       "rival": "Nacional",
-       "marcador": "3-4",
-       "fecha": "2026-11-08"
-      },
-      {
-       "r": "V",
-       "rival": "Peñarol",
-       "marcador": "1-0",
-       "fecha": "2026-11-15"
-      },
-      {
-       "r": "E",
-       "rival": "Villa Teresa",
-       "marcador": "2-2",
-       "fecha": "2026-11-21"
       }
      ]
     },
@@ -42425,21 +42425,15 @@
     },
     {
      "equipo": "River Plate",
-     "pj": 11,
+     "pj": 12,
      "g": 1,
      "e": 0,
-     "p": 10,
+     "p": 11,
      "gf": 4,
-     "gc": 51,
-     "dg": -47,
+     "gc": 56,
+     "dg": -52,
      "pts": 3,
      "forma": [
-      {
-       "r": "D",
-       "rival": "Nacional",
-       "marcador": "0-8",
-       "fecha": "2026-10-18"
-      },
       {
        "r": "D",
        "rival": "Peñarol",
@@ -42463,6 +42457,12 @@
        "rival": "Villa Teresa",
        "marcador": "1-4",
        "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Liverpool",
+       "marcador": "0-5",
+       "fecha": "2026-12-04"
       }
      ]
     },
@@ -42511,6 +42511,15 @@
     }
    ],
    "ultimos_resultados": [
+    {
+     "fecha": "2026-12-04T19:00:00",
+     "local": "Liverpool",
+     "visita": "River Plate",
+     "goles_local": 5,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91333/"
+    },
     {
      "fecha": "2026-12-03T20:15:00",
      "local": "Danubio",
@@ -42609,15 +42618,6 @@
      "goles_visita": 8,
      "jugado": true,
      "link_fuente": "https://lamovidaonline.net/event/91300/"
-    },
-    {
-     "fecha": "2026-11-01T13:30:00",
-     "local": "Danubio",
-     "visita": "Liverpool",
-     "goles_local": 0,
-     "goles_visita": 8,
-     "jugado": true,
-     "link_fuente": "https://lamovidaonline.net/event/91291/"
     }
    ],
    "proximos_partidos": [
@@ -42676,7 +42676,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 50,
+   "jugados": 51,
    "programados": 57,
    "calculada": true,
    "suma_de": [
@@ -42781,14 +42781,14 @@
     },
     {
      "equipo": "Liverpool",
-     "pj": 4,
-     "g": 2,
+     "pj": 5,
+     "g": 3,
      "e": 1,
      "p": 1,
-     "gf": 14,
+     "gf": 19,
      "gc": 6,
-     "dg": 8,
-     "pts": 7,
+     "dg": 13,
+     "pts": 10,
      "forma": [
       {
        "r": "V",
@@ -42813,6 +42813,12 @@
        "rival": "Villa Teresa",
        "marcador": "2-2",
        "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "River Plate",
+       "marcador": "5-0",
+       "fecha": "2026-12-04"
       }
      ]
     },
@@ -42929,13 +42935,13 @@
     },
     {
      "equipo": "River Plate",
-     "pj": 3,
+     "pj": 4,
      "g": 0,
      "e": 0,
-     "p": 3,
+     "p": 4,
      "gf": 1,
-     "gc": 17,
-     "dg": -16,
+     "gc": 22,
+     "dg": -21,
      "pts": 0,
      "forma": [
       {
@@ -42955,11 +42961,26 @@
        "rival": "Villa Teresa",
        "marcador": "1-4",
        "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Liverpool",
+       "marcador": "0-5",
+       "fecha": "2026-12-04"
       }
      ]
     }
    ],
    "ultimos_resultados": [
+    {
+     "fecha": "2026-12-04T19:00:00",
+     "local": "Liverpool",
+     "visita": "River Plate",
+     "goles_local": 5,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91333/"
+    },
     {
      "fecha": "2026-12-03T20:15:00",
      "local": "Danubio",
@@ -43058,15 +43079,6 @@
      "goles_visita": 8,
      "jugado": true,
      "link_fuente": "https://lamovidaonline.net/event/91300/"
-    },
-    {
-     "fecha": "2026-11-01T13:30:00",
-     "local": "Danubio",
-     "visita": "Liverpool",
-     "goles_local": 0,
-     "goles_visita": 8,
-     "jugado": true,
-     "link_fuente": "https://lamovidaonline.net/event/91291/"
     }
    ],
    "proximos_partidos": [
@@ -43125,7 +43137,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 14,
+   "jugados": 15,
    "programados": 21,
    "id": 734
   },

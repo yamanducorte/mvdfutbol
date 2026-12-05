@@ -39988,9 +39988,9 @@
     "fecha": "2026-12-04T19:00:00",
     "local": "Liverpool",
     "visita": "River Plate",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 5,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/91333/"
    },
    {
@@ -40987,7 +40987,7 @@
   "nombre": "1era Div Fem PlayOff 2026",
   "partidos": [
    {
-    "fecha": "2026-12-06T00:00:00",
+    "fecha": "2026-12-06T09:00:00",
     "local": "Peñarol",
     "visita": "Defensor Sp",
     "goles_local": null,
@@ -40996,7 +40996,7 @@
     "link_fuente": "https://lamovidaonline.net/event/93255/"
    },
    {
-    "fecha": "2026-12-06T00:00:00",
+    "fecha": "2026-12-06T10:00:00",
     "local": "Liverpool",
     "visita": "M.C.Torque",
     "goles_local": null,
@@ -41011,7 +41011,7 @@
   "nombre": "Sub19 Fem PlayOff 2026",
   "partidos": [
    {
-    "fecha": "2026-12-06T00:00:00",
+    "fecha": "2026-12-05T17:00:00",
     "local": "Peñarol",
     "visita": "Liverpool",
     "goles_local": null,
@@ -41020,7 +41020,7 @@
     "link_fuente": "https://lamovidaonline.net/event/93280/"
    },
    {
-    "fecha": "2026-12-06T00:00:00",
+    "fecha": "2026-12-06T16:00:00",
     "local": "Defensor Sp",
     "visita": "M.C.Torque",
     "goles_local": null,
