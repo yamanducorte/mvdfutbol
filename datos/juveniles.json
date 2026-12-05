@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T07:25:35+00:00",
+ "generado": "2026-12-05T11:44:22+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -13831,6 +13831,85 @@
    "jugados": 30,
    "programados": 30,
    "id": 638
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub19",
+   "torneo": "otro",
+   "division": "A",
+   "serie": null,
+   "subdivision": null,
+   "fase": null,
+   "nombre": "2026 Juveniles A Semifinales Sub19",
+   "titulo": "Sub 19 A",
+   "titulo_categoria": "Sub 19",
+   "estado": "en_curso",
+   "orden_categoria": 30,
+   "tabla": [
+    {
+     "equipo": "Peñarol",
+     "pj": 1,
+     "g": 1,
+     "e": 0,
+     "p": 0,
+     "gf": 1,
+     "gc": 0,
+     "dg": 1,
+     "pts": 3,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Albion",
+       "marcador": "1-0",
+       "fecha": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "equipo": "Albion",
+     "pj": 1,
+     "g": 0,
+     "e": 0,
+     "p": 1,
+     "gf": 0,
+     "gc": 1,
+     "dg": -1,
+     "pts": 0,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Peñarol",
+       "marcador": "0-1",
+       "fecha": "2026-12-04"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-12-04T18:00:00",
+     "local": "Albion",
+     "visita": "Peñarol",
+     "goles_local": 0,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/93199/"
+    }
+   ],
+   "proximos_partidos": [
+    {
+     "fecha": "2026-12-09T18:00:00",
+     "local": "Peñarol",
+     "visita": "Albion",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/93202/"
+    }
+   ],
+   "jugados": 1,
+   "programados": 2,
+   "id": 750
   },
   {
    "grupo": "juveniles",
@@ -36751,6 +36830,85 @@
    "jugados": 120,
    "programados": 120,
    "id": 597
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub14",
+   "torneo": "otro",
+   "division": "A",
+   "serie": null,
+   "subdivision": null,
+   "fase": null,
+   "nombre": "2026 Juveniles A Semifinales Sub14",
+   "titulo": "Sub 14 A",
+   "titulo_categoria": "Sub 14",
+   "estado": "en_curso",
+   "orden_categoria": 70,
+   "tabla": [
+    {
+     "equipo": "Danubio",
+     "pj": 1,
+     "g": 0,
+     "e": 1,
+     "p": 0,
+     "gf": 1,
+     "gc": 1,
+     "dg": 0,
+     "pts": 1,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Peñarol",
+       "marcador": "1-1",
+       "fecha": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "equipo": "Peñarol",
+     "pj": 1,
+     "g": 0,
+     "e": 1,
+     "p": 0,
+     "gf": 1,
+     "gc": 1,
+     "dg": 0,
+     "pts": 1,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Danubio",
+       "marcador": "1-1",
+       "fecha": "2026-12-04"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-12-04T08:30:00",
+     "local": "Peñarol",
+     "visita": "Danubio",
+     "goles_local": 1,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/93220/"
+    }
+   ],
+   "proximos_partidos": [
+    {
+     "fecha": "2026-12-09T17:00:00",
+     "local": "Danubio",
+     "visita": "Peñarol",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/93223/"
+    }
+   ],
+   "jugados": 1,
+   "programados": 2,
+   "id": 754
   },
   {
    "grupo": "juveniles",

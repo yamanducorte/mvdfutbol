@@ -40863,16 +40863,16 @@
   ]
  },
  "750": {
-  "estado": "sin_empezar",
+  "estado": "en_curso",
   "nombre": "2026 Juveniles A Semifinales Sub19",
   "partidos": [
    {
     "fecha": "2026-12-04T18:00:00",
     "local": "Albion",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93199/"
    },
    {
@@ -40959,16 +40959,16 @@
   ]
  },
  "754": {
-  "estado": "sin_empezar",
+  "estado": "en_curso",
   "nombre": "2026 Juveniles A Semifinales Sub14",
   "partidos": [
    {
     "fecha": "2026-12-04T08:30:00",
     "local": "Peñarol",
     "visita": "Danubio",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93220/"
    },
    {
