@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T07:11:53+00:00",
+ "generado": "2026-12-06T11:41:54+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -1339,42 +1339,6 @@
    ],
    "proximos_partidos": [
     {
-     "fecha": "2026-12-06T09:00:00",
-     "local": "Rocha",
-     "visita": "Huracán FC",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91510/"
-    },
-    {
-     "fecha": "2026-12-06T09:00:00",
-     "local": "Potencia",
-     "visita": "Uruguay Montevideo",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91607/"
-    },
-    {
-     "fecha": "2026-12-06T11:00:00",
-     "local": "Frontera Rivera",
-     "visita": "Montevideo Boca Jrs.",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91513/"
-    },
-    {
-     "fecha": "2026-12-06T11:00:00",
-     "local": "Huracán FC",
-     "visita": "Montevideo Boca Jrs.",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91610/"
-    },
-    {
      "fecha": "2026-12-06T13:00:00",
      "local": "El Tanque Sisley",
      "visita": "Dilio Sport",
@@ -1445,6 +1409,42 @@
      "goles_visita": null,
      "jugado": false,
      "link_fuente": "https://lamovidaonline.net/event/91622/"
+    },
+    {
+     "fecha": "2026-12-13T13:00:00",
+     "local": "Frontera Rivera",
+     "visita": "Potencia",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91528/"
+    },
+    {
+     "fecha": "2026-12-13T13:00:00",
+     "local": "Potencia",
+     "visita": "Mar de Fondo",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91625/"
+    },
+    {
+     "fecha": "2026-12-13T15:00:00",
+     "local": "El Tanque Sisley",
+     "visita": "Mar de Fondo",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91531/"
+    },
+    {
+     "fecha": "2026-12-13T15:00:00",
+     "local": "Huracán FC",
+     "visita": "Rocha",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91628/"
     }
    ],
    "jugados": 87,
@@ -9169,24 +9169,6 @@
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-06T09:00:00",
-     "local": "Potencia",
-     "visita": "Uruguay Montevideo",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91607/"
-    },
-    {
-     "fecha": "2026-12-06T11:00:00",
-     "local": "Huracán FC",
-     "visita": "Montevideo Boca Jrs.",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91610/"
-    },
     {
      "fecha": "2026-12-06T13:00:00",
      "local": "Mar de Fondo",
@@ -17823,24 +17805,6 @@
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-06T09:00:00",
-     "local": "Rocha",
-     "visita": "Huracán FC",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91510/"
-    },
-    {
-     "fecha": "2026-12-06T11:00:00",
-     "local": "Frontera Rivera",
-     "visita": "Montevideo Boca Jrs.",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91513/"
-    },
     {
      "fecha": "2026-12-06T13:00:00",
      "local": "El Tanque Sisley",
@@ -43017,33 +42981,6 @@
    ],
    "proximos_partidos": [
     {
-     "fecha": "2026-12-06T09:00:00",
-     "local": "River Plate",
-     "visita": "Fénix",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91336/"
-    },
-    {
-     "fecha": "2026-12-06T10:15:00",
-     "local": "Villa Teresa",
-     "visita": "Danubio",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91339/"
-    },
-    {
-     "fecha": "2026-12-06T11:30:00",
-     "local": "Peñarol",
-     "visita": "Nacional",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91342/"
-    },
-    {
      "fecha": "2026-12-13T09:00:00",
      "local": "Villa Teresa",
      "visita": "Nacional",
@@ -43477,33 +43414,6 @@
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-06T09:00:00",
-     "local": "River Plate",
-     "visita": "Fénix",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91336/"
-    },
-    {
-     "fecha": "2026-12-06T10:15:00",
-     "local": "Villa Teresa",
-     "visita": "Danubio",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91339/"
-    },
-    {
-     "fecha": "2026-12-06T11:30:00",
-     "local": "Peñarol",
-     "visita": "Nacional",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91342/"
-    },
     {
      "fecha": "2026-12-13T09:00:00",
      "local": "Villa Teresa",
