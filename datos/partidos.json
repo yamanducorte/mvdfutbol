@@ -19165,7 +19165,7 @@
  },
  "662": {
   "estado": "terminado",
-  "nombre": "2026 Serie de Honor Sub14",
+  "nombre": "2026 Serie de Honor Sub14 Fem",
   "partidos": [
    {
     "fecha": "2026-06-27T13:00:00",
@@ -19657,7 +19657,7 @@
  },
  "663": {
   "estado": "terminado",
-  "nombre": "2026 Serie de Honor Sub16",
+  "nombre": "2026 Serie de Honor Sub16 Fem",
   "partidos": [
    {
     "fecha": "2026-06-27T15:00:00",
@@ -20311,7 +20311,7 @@
  },
  "664": {
   "estado": "terminado",
-  "nombre": "2026 Serie Campeonato Sub14",
+  "nombre": "2026 Serie Campeonato Sub14 Fem",
   "partidos": [
    {
     "fecha": "2026-06-27T17:30:00",
@@ -20821,7 +20821,7 @@
  },
  "665": {
   "estado": "terminado",
-  "nombre": "2026 Serie Campeonato Sub16",
+  "nombre": "2026 Serie Campeonato Sub16 Fem",
   "partidos": [
    {
     "fecha": "2026-06-27T15:30:00",
@@ -40839,7 +40839,7 @@
   ]
  },
  "749": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "Liga AUF Finales 2026",
   "partidos": [
    {
@@ -40911,16 +40911,16 @@
   ]
  },
  "752": {
-  "estado": "sin_empezar",
+  "estado": "en_curso",
   "nombre": "2026 Juveniles A Semifinales Sub16",
   "partidos": [
    {
     "fecha": "2026-12-06T08:30:00",
     "local": "Nacional",
     "visita": "Boston River",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93206/"
    },
    {
@@ -41007,7 +41007,7 @@
   ]
  },
  "756": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "Sub19 Fem PlayOff 2026",
   "partidos": [
    {
