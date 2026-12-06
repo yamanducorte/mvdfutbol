@@ -40935,16 +40935,16 @@
   ]
  },
  "753": {
-  "estado": "sin_empezar",
+  "estado": "en_curso",
   "nombre": "2026 Juveniles A Semifinales Sub15",
   "partidos": [
    {
     "fecha": "2026-12-05T18:00:00",
     "local": "M.C.Torque",
     "visita": "Nacional",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93213/"
    },
    {
@@ -41007,16 +41007,16 @@
   ]
  },
  "756": {
-  "estado": "sin_empezar",
+  "estado": "en_curso",
   "nombre": "Sub19 Fem PlayOff 2026",
   "partidos": [
    {
     "fecha": "2026-12-05T17:00:00",
     "local": "Peñarol",
     "visita": "Liverpool",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 3,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93280/"
    },
    {

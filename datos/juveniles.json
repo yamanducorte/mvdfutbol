@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T20:21:28+00:00",
+ "generado": "2026-12-06T01:50:03+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -16515,6 +16515,85 @@
    "id": 728
   },
   {
+   "grupo": "femenino",
+   "categoria": "sub19",
+   "torneo": "otro",
+   "division": null,
+   "serie": null,
+   "subdivision": null,
+   "fase": null,
+   "nombre": "Sub19 Fem PlayOff 2026",
+   "titulo": "Sub 19",
+   "titulo_categoria": "Sub 19",
+   "estado": "en_curso",
+   "orden_categoria": 30,
+   "tabla": [
+    {
+     "equipo": "Peñarol",
+     "pj": 1,
+     "g": 1,
+     "e": 0,
+     "p": 0,
+     "gf": 3,
+     "gc": 0,
+     "dg": 3,
+     "pts": 3,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Liverpool",
+       "marcador": "3-0",
+       "fecha": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "equipo": "Liverpool",
+     "pj": 1,
+     "g": 0,
+     "e": 0,
+     "p": 1,
+     "gf": 0,
+     "gc": 3,
+     "dg": -3,
+     "pts": 0,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Peñarol",
+       "marcador": "0-3",
+       "fecha": "2026-12-05"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-12-05T17:00:00",
+     "local": "Peñarol",
+     "visita": "Liverpool",
+     "goles_local": 3,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/93280/"
+    }
+   ],
+   "proximos_partidos": [
+    {
+     "fecha": "2026-12-06T16:00:00",
+     "local": "Defensor Sp",
+     "visita": "M.C.Torque",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/93283/"
+    }
+   ],
+   "jugados": 1,
+   "programados": 2,
+   "id": 756
+  },
+  {
    "grupo": "juveniles",
    "categoria": "sub17",
    "division": "A",
@@ -32119,6 +32198,85 @@
    "jugados": 120,
    "programados": 120,
    "id": 598
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub15",
+   "torneo": "otro",
+   "division": "A",
+   "serie": null,
+   "subdivision": null,
+   "fase": null,
+   "nombre": "2026 Juveniles A Semifinales Sub15",
+   "titulo": "Sub 15 A",
+   "titulo_categoria": "Sub 15",
+   "estado": "en_curso",
+   "orden_categoria": 60,
+   "tabla": [
+    {
+     "equipo": "Nacional",
+     "pj": 1,
+     "g": 1,
+     "e": 0,
+     "p": 0,
+     "gf": 1,
+     "gc": 0,
+     "dg": 1,
+     "pts": 3,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "M.C.Torque",
+       "marcador": "1-0",
+       "fecha": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "equipo": "M.C.Torque",
+     "pj": 1,
+     "g": 0,
+     "e": 0,
+     "p": 1,
+     "gf": 0,
+     "gc": 1,
+     "dg": -1,
+     "pts": 0,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Nacional",
+       "marcador": "0-1",
+       "fecha": "2026-12-05"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-12-05T18:00:00",
+     "local": "M.C.Torque",
+     "visita": "Nacional",
+     "goles_local": 0,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/93213/"
+    }
+   ],
+   "proximos_partidos": [
+    {
+     "fecha": "2026-12-12T00:00:00",
+     "local": "Nacional",
+     "visita": "M.C.Torque",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/93216/"
+    }
+   ],
+   "jugados": 1,
+   "programados": 2,
+   "id": 753
   },
   {
    "grupo": "juveniles",
