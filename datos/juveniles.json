@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T13:03:43+00:00",
+ "generado": "2026-12-08T02:21:21+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -43004,7 +43004,34 @@
    ],
    "proximos_partidos": [
     {
-     "fecha": "2026-12-13T09:00:00",
+     "fecha": "2026-12-09T19:00:00",
+     "local": "Villa Teresa",
+     "visita": "Danubio",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91339/"
+    },
+    {
+     "fecha": "2026-12-09T20:15:00",
+     "local": "River Plate",
+     "visita": "Fénix",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91336/"
+    },
+    {
+     "fecha": "2026-12-10T20:00:00",
+     "local": "Peñarol",
+     "visita": "Nacional",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91342/"
+    },
+    {
+     "fecha": "2026-12-11T19:00:00",
      "local": "Villa Teresa",
      "visita": "Nacional",
      "goles_local": null,
@@ -43013,7 +43040,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91345/"
     },
     {
-     "fecha": "2026-12-13T10:15:00",
+     "fecha": "2026-12-13T12:30:00",
      "local": "River Plate",
      "visita": "Danubio",
      "goles_local": null,
@@ -43022,7 +43049,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91348/"
     },
     {
-     "fecha": "2026-12-13T11:30:00",
+     "fecha": "2026-12-13T13:45:00",
      "local": "Fénix",
      "visita": "Liverpool",
      "goles_local": null,
@@ -43438,7 +43465,34 @@
    ],
    "proximos_partidos": [
     {
-     "fecha": "2026-12-13T09:00:00",
+     "fecha": "2026-12-09T19:00:00",
+     "local": "Villa Teresa",
+     "visita": "Danubio",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91339/"
+    },
+    {
+     "fecha": "2026-12-09T20:15:00",
+     "local": "River Plate",
+     "visita": "Fénix",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91336/"
+    },
+    {
+     "fecha": "2026-12-10T20:00:00",
+     "local": "Peñarol",
+     "visita": "Nacional",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91342/"
+    },
+    {
+     "fecha": "2026-12-11T19:00:00",
      "local": "Villa Teresa",
      "visita": "Nacional",
      "goles_local": null,
@@ -43447,7 +43501,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91345/"
     },
     {
-     "fecha": "2026-12-13T10:15:00",
+     "fecha": "2026-12-13T12:30:00",
      "local": "River Plate",
      "visita": "Danubio",
      "goles_local": null,
@@ -43456,7 +43510,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91348/"
     },
     {
-     "fecha": "2026-12-13T11:30:00",
+     "fecha": "2026-12-13T13:45:00",
      "local": "Fénix",
      "visita": "Liverpool",
      "goles_local": null,
