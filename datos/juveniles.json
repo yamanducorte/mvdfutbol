@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T16:22:40+00:00",
+ "generado": "2026-12-10T02:54:12+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -13797,7 +13797,7 @@
    "nombre": "2026 Juveniles A Semifinales Sub19",
    "titulo": "Sub 19 A",
    "titulo_categoria": "Sub 19",
-   "estado": "en_curso",
+   "estado": "terminado",
    "orden_categoria": 30,
    "tabla": [
     {
@@ -13850,17 +13850,7 @@
      "link_fuente": "https://lamovidaonline.net/event/93199/"
     }
    ],
-   "proximos_partidos": [
-    {
-     "fecha": "2026-12-09T18:00:00",
-     "local": "Peñarol",
-     "visita": "Albion",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/93202/"
-    }
-   ],
+   "proximos_partidos": [],
    "jugados": 1,
    "programados": 2,
    "id": 750
@@ -37066,7 +37056,7 @@
    "nombre": "2026 Juveniles A Semifinales Sub14",
    "titulo": "Sub 14 A",
    "titulo_categoria": "Sub 14",
-   "estado": "en_curso",
+   "estado": "terminado",
    "orden_categoria": 70,
    "tabla": [
     {
@@ -37119,17 +37109,7 @@
      "link_fuente": "https://lamovidaonline.net/event/93220/"
     }
    ],
-   "proximos_partidos": [
-    {
-     "fecha": "2026-12-09T17:00:00",
-     "local": "Danubio",
-     "visita": "Peñarol",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/93223/"
-    }
-   ],
+   "proximos_partidos": [],
    "jugados": 1,
    "programados": 2,
    "id": 754
@@ -42635,21 +42615,15 @@
     },
     {
      "equipo": "Villa Teresa",
-     "pj": 12,
-     "g": 5,
+     "pj": 13,
+     "g": 6,
      "e": 2,
      "p": 5,
-     "gf": 26,
-     "gc": 20,
-     "dg": 6,
-     "pts": 17,
+     "gf": 30,
+     "gc": 21,
+     "dg": 9,
+     "pts": 20,
      "forma": [
-      {
-       "r": "E",
-       "rival": "Liverpool",
-       "marcador": "1-1",
-       "fecha": "2026-10-23"
-      },
       {
        "r": "D",
        "rival": "Peñarol",
@@ -42673,6 +42647,12 @@
        "rival": "Fénix",
        "marcador": "0-2",
        "fecha": "2026-12-03"
+      },
+      {
+       "r": "V",
+       "rival": "Danubio",
+       "marcador": "4-1",
+       "fecha": "2026-12-09"
       }
      ]
     },
@@ -42721,21 +42701,15 @@
     },
     {
      "equipo": "Danubio",
-     "pj": 12,
+     "pj": 13,
      "g": 5,
      "e": 0,
-     "p": 7,
-     "gf": 19,
-     "gc": 43,
-     "dg": -24,
+     "p": 8,
+     "gf": 20,
+     "gc": 47,
+     "dg": -27,
      "pts": 15,
      "forma": [
-      {
-       "r": "D",
-       "rival": "Liverpool",
-       "marcador": "1-6",
-       "fecha": "2026-10-18"
-      },
       {
        "r": "D",
        "rival": "Liverpool",
@@ -42759,6 +42733,12 @@
        "rival": "Peñarol",
        "marcador": "0-5",
        "fecha": "2026-12-03"
+      },
+      {
+       "r": "D",
+       "rival": "Villa Teresa",
+       "marcador": "1-4",
+       "fecha": "2026-12-09"
       }
      ]
     },
@@ -42894,6 +42874,15 @@
    ],
    "ultimos_resultados": [
     {
+     "fecha": "2026-12-09T19:00:00",
+     "local": "Villa Teresa",
+     "visita": "Danubio",
+     "goles_local": 4,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91339/"
+    },
+    {
      "fecha": "2026-12-04T19:00:00",
      "local": "Liverpool",
      "visita": "River Plate",
@@ -42991,36 +42980,9 @@
      "goles_visita": 0,
      "jugado": true,
      "link_fuente": "https://lamovidaonline.net/event/91306/"
-    },
-    {
-     "fecha": "2026-11-08T11:00:00",
-     "local": "River Plate",
-     "visita": "Peñarol",
-     "goles_local": 0,
-     "goles_visita": 8,
-     "jugado": true,
-     "link_fuente": "https://lamovidaonline.net/event/91300/"
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-09T19:00:00",
-     "local": "Villa Teresa",
-     "visita": "Danubio",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91339/"
-    },
-    {
-     "fecha": "2026-12-09T20:15:00",
-     "local": "River Plate",
-     "visita": "Fénix",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91336/"
-    },
     {
      "fecha": "2026-12-10T20:00:00",
      "local": "Peñarol",
@@ -43038,6 +43000,15 @@
      "goles_visita": null,
      "jugado": false,
      "link_fuente": "https://lamovidaonline.net/event/91345/"
+    },
+    {
+     "fecha": "2026-12-11T20:00:00",
+     "local": "River Plate",
+     "visita": "Fénix",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91336/"
     },
     {
      "fecha": "2026-12-13T12:30:00",
@@ -43058,7 +43029,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 51,
+   "jugados": 52,
    "programados": 57,
    "calculada": true,
    "suma_de": [
@@ -43206,14 +43177,14 @@
     },
     {
      "equipo": "Villa Teresa",
-     "pj": 4,
-     "g": 1,
+     "pj": 5,
+     "g": 2,
      "e": 1,
      "p": 2,
-     "gf": 6,
-     "gc": 8,
-     "dg": -2,
-     "pts": 4,
+     "gf": 10,
+     "gc": 9,
+     "dg": 1,
+     "pts": 7,
      "forma": [
       {
        "r": "D",
@@ -43238,6 +43209,12 @@
        "rival": "Fénix",
        "marcador": "0-2",
        "fecha": "2026-12-03"
+      },
+      {
+       "r": "V",
+       "rival": "Danubio",
+       "marcador": "4-1",
+       "fecha": "2026-12-09"
       }
      ]
     },
@@ -43280,13 +43257,13 @@
     },
     {
      "equipo": "Danubio",
-     "pj": 4,
+     "pj": 5,
      "g": 1,
      "e": 0,
-     "p": 3,
-     "gf": 3,
-     "gc": 18,
-     "dg": -15,
+     "p": 4,
+     "gf": 4,
+     "gc": 22,
+     "dg": -18,
      "pts": 3,
      "forma": [
       {
@@ -43312,6 +43289,12 @@
        "rival": "Peñarol",
        "marcador": "0-5",
        "fecha": "2026-12-03"
+      },
+      {
+       "r": "D",
+       "rival": "Villa Teresa",
+       "marcador": "1-4",
+       "fecha": "2026-12-09"
       }
      ]
     },
@@ -43354,6 +43337,15 @@
     }
    ],
    "ultimos_resultados": [
+    {
+     "fecha": "2026-12-09T19:00:00",
+     "local": "Villa Teresa",
+     "visita": "Danubio",
+     "goles_local": 4,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91339/"
+    },
     {
      "fecha": "2026-12-04T19:00:00",
      "local": "Liverpool",
@@ -43452,36 +43444,9 @@
      "goles_visita": 0,
      "jugado": true,
      "link_fuente": "https://lamovidaonline.net/event/91306/"
-    },
-    {
-     "fecha": "2026-11-08T11:00:00",
-     "local": "River Plate",
-     "visita": "Peñarol",
-     "goles_local": 0,
-     "goles_visita": 8,
-     "jugado": true,
-     "link_fuente": "https://lamovidaonline.net/event/91300/"
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-09T19:00:00",
-     "local": "Villa Teresa",
-     "visita": "Danubio",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91339/"
-    },
-    {
-     "fecha": "2026-12-09T20:15:00",
-     "local": "River Plate",
-     "visita": "Fénix",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91336/"
-    },
     {
      "fecha": "2026-12-10T20:00:00",
      "local": "Peñarol",
@@ -43499,6 +43464,15 @@
      "goles_visita": null,
      "jugado": false,
      "link_fuente": "https://lamovidaonline.net/event/91345/"
+    },
+    {
+     "fecha": "2026-12-11T20:00:00",
+     "local": "River Plate",
+     "visita": "Fénix",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/91336/"
     },
     {
      "fecha": "2026-12-13T12:30:00",
@@ -43519,7 +43493,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 15,
+   "jugados": 16,
    "programados": 21,
    "id": 734
   },
