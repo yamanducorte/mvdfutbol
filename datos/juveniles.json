@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T17:57:02+00:00",
+ "generado": "2026-12-11T05:47:14+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -32242,7 +32242,7 @@
    ],
    "proximos_partidos": [
     {
-     "fecha": "2026-12-12T00:00:00",
+     "fecha": "2026-12-12T08:30:00",
      "local": "Nacional",
      "visita": "M.C.Torque",
      "goles_local": null,
@@ -42485,6 +42485,49 @@
    "orden_categoria": 90,
    "tabla": [
     {
+     "equipo": "Peñarol",
+     "pj": 14,
+     "g": 11,
+     "e": 1,
+     "p": 2,
+     "gf": 53,
+     "gc": 6,
+     "dg": 47,
+     "pts": 34,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "River Plate",
+       "marcador": "8-0",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "D",
+       "rival": "Liverpool",
+       "marcador": "0-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "4-0",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Danubio",
+       "marcador": "5-0",
+       "fecha": "2026-12-03"
+      },
+      {
+       "r": "V",
+       "rival": "Nacional",
+       "marcador": "2-0",
+       "fecha": "2026-12-10"
+      }
+     ]
+    },
+    {
      "equipo": "Liverpool",
      "pj": 13,
      "g": 10,
@@ -42528,65 +42571,16 @@
      ]
     },
     {
-     "equipo": "Peñarol",
+     "equipo": "Nacional",
      "pj": 13,
      "g": 10,
      "e": 1,
      "p": 2,
-     "gf": 51,
-     "gc": 6,
-     "dg": 45,
-     "pts": 31,
-     "forma": [
-      {
-       "r": "V",
-       "rival": "Villa Teresa",
-       "marcador": "3-0",
-       "fecha": "2026-11-01"
-      },
-      {
-       "r": "V",
-       "rival": "River Plate",
-       "marcador": "8-0",
-       "fecha": "2026-11-08"
-      },
-      {
-       "r": "D",
-       "rival": "Liverpool",
-       "marcador": "0-1",
-       "fecha": "2026-11-15"
-      },
-      {
-       "r": "V",
-       "rival": "Fénix",
-       "marcador": "4-0",
-       "fecha": "2026-11-22"
-      },
-      {
-       "r": "V",
-       "rival": "Danubio",
-       "marcador": "5-0",
-       "fecha": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "equipo": "Nacional",
-     "pj": 12,
-     "g": 10,
-     "e": 1,
-     "p": 1,
      "gf": 48,
-     "gc": 15,
-     "dg": 33,
+     "gc": 17,
+     "dg": 31,
      "pts": 31,
      "forma": [
-      {
-       "r": "V",
-       "rival": "Cerro",
-       "marcador": "3-0",
-       "fecha": "2026-10-25"
-      },
       {
        "r": "V",
        "rival": "River Plate",
@@ -42610,6 +42604,12 @@
        "rival": "Danubio",
        "marcador": "5-2",
        "fecha": "2026-11-30"
+      },
+      {
+       "r": "D",
+       "rival": "Peñarol",
+       "marcador": "0-2",
+       "fecha": "2026-12-10"
       }
      ]
     },
@@ -42874,6 +42874,15 @@
    ],
    "ultimos_resultados": [
     {
+     "fecha": "2026-12-10T20:00:00",
+     "local": "Peñarol",
+     "visita": "Nacional",
+     "goles_local": 2,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91342/"
+    },
+    {
      "fecha": "2026-12-09T19:00:00",
      "local": "Villa Teresa",
      "visita": "Danubio",
@@ -42971,27 +42980,9 @@
      "goles_visita": 4,
      "jugado": true,
      "link_fuente": "https://lamovidaonline.net/event/91303/"
-    },
-    {
-     "fecha": "2026-11-08T12:15:00",
-     "local": "Danubio",
-     "visita": "Fénix",
-     "goles_local": 1,
-     "goles_visita": 0,
-     "jugado": true,
-     "link_fuente": "https://lamovidaonline.net/event/91306/"
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-10T20:00:00",
-     "local": "Peñarol",
-     "visita": "Nacional",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91342/"
-    },
     {
      "fecha": "2026-12-11T19:00:00",
      "local": "Villa Teresa",
@@ -43029,7 +43020,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 52,
+   "jugados": 53,
    "programados": 57,
    "calculada": true,
    "suma_de": [
@@ -43054,21 +43045,15 @@
    "tabla": [
     {
      "equipo": "Peñarol",
-     "pj": 5,
-     "g": 4,
+     "pj": 6,
+     "g": 5,
      "e": 0,
      "p": 1,
-     "gf": 20,
+     "gf": 22,
      "gc": 1,
-     "dg": 19,
-     "pts": 12,
+     "dg": 21,
+     "pts": 15,
      "forma": [
-      {
-       "r": "V",
-       "rival": "Villa Teresa",
-       "marcador": "3-0",
-       "fecha": "2026-11-01"
-      },
       {
        "r": "V",
        "rival": "River Plate",
@@ -43092,18 +43077,24 @@
        "rival": "Danubio",
        "marcador": "5-0",
        "fecha": "2026-12-03"
+      },
+      {
+       "r": "V",
+       "rival": "Nacional",
+       "marcador": "2-0",
+       "fecha": "2026-12-10"
       }
      ]
     },
     {
      "equipo": "Nacional",
-     "pj": 4,
+     "pj": 5,
      "g": 4,
      "e": 0,
-     "p": 0,
+     "p": 1,
      "gf": 17,
-     "gc": 6,
-     "dg": 11,
+     "gc": 8,
+     "dg": 9,
      "pts": 12,
      "forma": [
       {
@@ -43129,6 +43120,12 @@
        "rival": "Danubio",
        "marcador": "5-2",
        "fecha": "2026-11-30"
+      },
+      {
+       "r": "D",
+       "rival": "Peñarol",
+       "marcador": "0-2",
+       "fecha": "2026-12-10"
       }
      ]
     },
@@ -43338,6 +43335,15 @@
    ],
    "ultimos_resultados": [
     {
+     "fecha": "2026-12-10T20:00:00",
+     "local": "Peñarol",
+     "visita": "Nacional",
+     "goles_local": 2,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/91342/"
+    },
+    {
      "fecha": "2026-12-09T19:00:00",
      "local": "Villa Teresa",
      "visita": "Danubio",
@@ -43435,27 +43441,9 @@
      "goles_visita": 4,
      "jugado": true,
      "link_fuente": "https://lamovidaonline.net/event/91303/"
-    },
-    {
-     "fecha": "2026-11-08T12:15:00",
-     "local": "Danubio",
-     "visita": "Fénix",
-     "goles_local": 1,
-     "goles_visita": 0,
-     "jugado": true,
-     "link_fuente": "https://lamovidaonline.net/event/91306/"
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-10T20:00:00",
-     "local": "Peñarol",
-     "visita": "Nacional",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91342/"
-    },
     {
      "fecha": "2026-12-11T19:00:00",
      "local": "Villa Teresa",
@@ -43493,7 +43481,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91351/"
     }
    ],
-   "jugados": 16,
+   "jugados": 17,
    "programados": 21,
    "id": 734
   },

@@ -40006,9 +40006,9 @@
     "fecha": "2026-12-10T20:00:00",
     "local": "Peñarol",
     "visita": "Nacional",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 2,
+    "goles_visita": 0,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/91342/"
    },
    {
@@ -40948,7 +40948,7 @@
     "link_fuente": "https://lamovidaonline.net/event/93213/"
    },
    {
-    "fecha": "2026-12-12T00:00:00",
+    "fecha": "2026-12-12T08:30:00",
     "local": "Nacional",
     "visita": "M.C.Torque",
     "goles_local": null,
