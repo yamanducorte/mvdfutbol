@@ -40015,18 +40015,18 @@
     "fecha": "2026-12-11T19:00:00",
     "local": "Villa Teresa",
     "visita": "Nacional",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/91345/"
    },
    {
     "fecha": "2026-12-11T20:00:00",
     "local": "River Plate",
     "visita": "Fénix",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 0,
+    "goles_visita": 2,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/91336/"
    },
    {
@@ -40887,7 +40887,7 @@
   ]
  },
  "751": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Semifinales Sub17",
   "partidos": [
    {
@@ -40911,7 +40911,7 @@
   ]
  },
  "752": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Semifinales Sub16",
   "partidos": [
    {
@@ -40935,7 +40935,7 @@
   ]
  },
  "753": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 Juveniles A Semifinales Sub15",
   "partidos": [
    {
