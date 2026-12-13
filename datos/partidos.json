@@ -41029,5 +41029,20 @@
     "link_fuente": "https://lamovidaonline.net/event/93283/"
    }
   ]
+ },
+ "758": {
+  "estado": "sin_empezar",
+  "nombre": "Sub19 Fem Final Fase 3 2026",
+  "partidos": [
+   {
+    "fecha": "2026-12-13T09:00:14",
+    "local": "Nacional",
+    "visita": "Peñarol",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/nacional-vs-penarol-2/"
+   }
+  ]
  }
 }
