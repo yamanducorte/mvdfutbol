@@ -39855,7 +39855,7 @@
   ]
  },
  "734": {
-  "estado": "en_curso",
+  "estado": "terminado",
   "nombre": "2026 AUFI Torneo Clausura Sub11",
   "partidos": [
    {
@@ -41031,16 +41031,16 @@
   ]
  },
  "758": {
-  "estado": "sin_empezar",
+  "estado": "terminado",
   "nombre": "Sub19 Fem Final Fase 3 2026",
   "partidos": [
    {
     "fecha": "2026-12-13T09:00:14",
     "local": "Nacional",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 4,
+    "goles_visita": 1,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/nacional-vs-penarol-2/"
    }
   ]

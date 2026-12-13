@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:07:20+00:00",
+ "generado": "2026-12-13T17:24:01+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -1338,24 +1338,6 @@
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-13T15:00:00",
-     "local": "El Tanque Sisley",
-     "visita": "Mar de Fondo",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91531/"
-    },
-    {
-     "fecha": "2026-12-13T15:00:00",
-     "local": "Huracán FC",
-     "visita": "Rocha",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91628/"
-    },
     {
      "fecha": "2026-12-20T09:00:00",
      "local": "Huracán FC",
@@ -8633,7 +8615,7 @@
    "nombre": "Sub 19 B · Tabla anual",
    "titulo": "Sub 19 B · Tabla anual",
    "titulo_categoria": "Sub 19",
-   "estado": "en_curso",
+   "estado": "terminado",
    "orden_categoria": 30,
    "tabla": [
     {
@@ -9104,17 +9086,7 @@
      "link_fuente": "https://lamovidaonline.net/event/90305/"
     }
    ],
-   "proximos_partidos": [
-    {
-     "fecha": "2026-12-13T15:00:00",
-     "local": "Huracán FC",
-     "visita": "Rocha",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91628/"
-    }
-   ],
+   "proximos_partidos": [],
    "jugados": 20,
    "programados": 64,
    "calculada": true,
@@ -16380,6 +16352,75 @@
   {
    "grupo": "femenino",
    "categoria": "sub19",
+   "torneo": "final",
+   "division": null,
+   "serie": null,
+   "subdivision": null,
+   "fase": null,
+   "nombre": "Sub19 Fem Final Fase 3 2026",
+   "titulo": "Sub 19 · Torneo Final",
+   "titulo_categoria": "Sub 19",
+   "estado": "terminado",
+   "orden_categoria": 30,
+   "tabla": [
+    {
+     "equipo": "Nacional",
+     "pj": 1,
+     "g": 1,
+     "e": 0,
+     "p": 0,
+     "gf": 4,
+     "gc": 1,
+     "dg": 3,
+     "pts": 3,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Peñarol",
+       "marcador": "4-1",
+       "fecha": "2026-12-13"
+      }
+     ]
+    },
+    {
+     "equipo": "Peñarol",
+     "pj": 1,
+     "g": 0,
+     "e": 0,
+     "p": 1,
+     "gf": 1,
+     "gc": 4,
+     "dg": -3,
+     "pts": 0,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Nacional",
+       "marcador": "1-4",
+       "fecha": "2026-12-13"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-12-13T09:00:14",
+     "local": "Nacional",
+     "visita": "Peñarol",
+     "goles_local": 4,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/nacional-vs-penarol-2/"
+    }
+   ],
+   "proximos_partidos": [],
+   "jugados": 1,
+   "programados": 1,
+   "id": 758
+  },
+  {
+   "grupo": "femenino",
+   "categoria": "sub19",
    "torneo": "otro",
    "division": null,
    "serie": null,
@@ -17676,15 +17717,6 @@
     }
    ],
    "proximos_partidos": [
-    {
-     "fecha": "2026-12-13T15:00:00",
-     "local": "El Tanque Sisley",
-     "visita": "Mar de Fondo",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91531/"
-    },
     {
      "fecha": "2026-12-20T09:00:00",
      "local": "Huracán FC",
@@ -42343,7 +42375,7 @@
    "nombre": "Sub 11 · Tabla anual",
    "titulo": "Sub 11 · Tabla anual",
    "titulo_categoria": "Sub 11",
-   "estado": "en_curso",
+   "estado": "terminado",
    "orden_categoria": 90,
    "tabla": [
     {
@@ -42844,17 +42876,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91312/"
     }
    ],
-   "proximos_partidos": [
-    {
-     "fecha": "2026-12-13T13:45:00",
-     "local": "Fénix",
-     "visita": "Liverpool",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91351/"
-    }
-   ],
+   "proximos_partidos": [],
    "jugados": 55,
    "programados": 57,
    "calculada": true,
@@ -42875,7 +42897,7 @@
    "nombre": "2026 AUFI Torneo Clausura Sub11",
    "titulo": "Sub 11 · Torneo Clausura",
    "titulo_categoria": "Sub 11",
-   "estado": "en_curso",
+   "estado": "terminado",
    "orden_categoria": 90,
    "tabla": [
     {
@@ -43290,17 +43312,7 @@
      "link_fuente": "https://lamovidaonline.net/event/91312/"
     }
    ],
-   "proximos_partidos": [
-    {
-     "fecha": "2026-12-13T13:45:00",
-     "local": "Fénix",
-     "visita": "Liverpool",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91351/"
-    }
-   ],
+   "proximos_partidos": [],
    "jugados": 19,
    "programados": 21,
    "id": 734
