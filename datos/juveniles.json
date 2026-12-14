@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T03:43:26+00:00",
+ "generado": "2026-12-14T13:49:11+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -42375,7 +42375,7 @@
    "nombre": "Sub 11 · Tabla anual",
    "titulo": "Sub 11 · Tabla anual",
    "titulo_categoria": "Sub 11",
-   "estado": "terminado",
+   "estado": "en_curso",
    "orden_categoria": 90,
    "tabla": [
     {
@@ -42876,9 +42876,19 @@
      "link_fuente": "https://lamovidaonline.net/event/91312/"
     }
    ],
-   "proximos_partidos": [],
+   "proximos_partidos": [
+    {
+     "fecha": "2026-12-16T00:00:00",
+     "local": "Peñarol",
+     "visita": "Nacional",
+     "goles_local": null,
+     "goles_visita": null,
+     "jugado": false,
+     "link_fuente": "https://lamovidaonline.net/event/93449/"
+    }
+   ],
    "jugados": 55,
-   "programados": 57,
+   "programados": 58,
    "calculada": true,
    "suma_de": [
     "Torneo Apertura",

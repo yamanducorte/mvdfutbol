@@ -41044,5 +41044,20 @@
     "link_fuente": "https://lamovidaonline.net/event/nacional-vs-penarol-2/"
    }
   ]
+ },
+ "759": {
+  "estado": "sin_empezar",
+  "nombre": "2026 AUFI Final Torneo Clausura Sub11",
+  "partidos": [
+   {
+    "fecha": "2026-12-16T00:00:00",
+    "local": "Peñarol",
+    "visita": "Nacional",
+    "goles_local": null,
+    "goles_visita": null,
+    "jugado": false,
+    "link_fuente": "https://lamovidaonline.net/event/93449/"
+   }
+  ]
  }
 }
