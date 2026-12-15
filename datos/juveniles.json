@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T09:59:24+00:00",
+ "generado": "2026-12-15T19:23:42+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -42878,9 +42878,9 @@
    ],
    "proximos_partidos": [
     {
-     "fecha": "2026-12-16T00:00:00",
-     "local": "Peñarol",
-     "visita": "Nacional",
+     "fecha": "2026-12-16T20:30:00",
+     "local": "Nacional",
+     "visita": "Peñarol",
      "goles_local": null,
      "goles_visita": null,
      "jugado": false,
