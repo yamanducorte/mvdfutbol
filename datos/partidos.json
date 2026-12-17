@@ -41046,16 +41046,16 @@
   ]
  },
  "759": {
-  "estado": "sin_empezar",
+  "estado": "terminado",
   "nombre": "2026 AUFI Final Torneo Clausura Sub11",
   "partidos": [
    {
     "fecha": "2026-12-16T20:30:00",
     "local": "Nacional",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 4,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/93449/"
    }
   ]
