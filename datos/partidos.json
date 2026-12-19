@@ -41061,16 +41061,16 @@
   ]
  },
  "763": {
-  "estado": "sin_empezar",
+  "estado": "terminado",
   "nombre": "2026 AUFI Final Campeonato Uruguayo Sub11",
   "partidos": [
    {
     "fecha": "2026-12-18T18:30:04",
     "local": "Liverpool",
     "visita": "Peñarol",
-    "goles_local": null,
-    "goles_visita": null,
-    "jugado": false,
+    "goles_local": 1,
+    "goles_visita": 3,
+    "jugado": true,
     "link_fuente": "https://lamovidaonline.net/event/liverpool-vs-penarol/"
    }
   ]
