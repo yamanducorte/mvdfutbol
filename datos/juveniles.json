@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T09:14:05+00:00",
+ "generado": "2026-12-20T15:37:44+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
  "ligas": [
   {
@@ -836,7 +836,7 @@
    "nombre": "Juveniles B · Tabla anual general",
    "titulo": "Juveniles B · Tabla anual general",
    "titulo_categoria": null,
-   "estado": "en_curso",
+   "estado": "terminado",
    "orden_categoria": 5,
    "tabla": [
     {
@@ -1337,35 +1337,7 @@
      "link_fuente": "https://lamovidaonline.net/event/92182/"
     }
    ],
-   "proximos_partidos": [
-    {
-     "fecha": "2026-12-20T11:00:00",
-     "local": "Uruguay Montevideo",
-     "visita": "Potencia",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91537/"
-    },
-    {
-     "fecha": "2026-12-20T13:00:00",
-     "local": "Rocha",
-     "visita": "Mar de Fondo",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91540/"
-    },
-    {
-     "fecha": "2026-12-20T15:00:00",
-     "local": "Frontera Rivera",
-     "visita": "El Tanque Sisley",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91543/"
-    }
-   ],
+   "proximos_partidos": [],
    "jugados": 87,
    "programados": 245,
    "general": true,
@@ -17308,7 +17280,7 @@
    "nombre": "Sub 17 B · Tabla anual",
    "titulo": "Sub 17 B · Tabla anual",
    "titulo_categoria": "Sub 17",
-   "estado": "en_curso",
+   "estado": "terminado",
    "orden_categoria": 40,
    "tabla": [
     {
@@ -17707,35 +17679,7 @@
      "link_fuente": "https://lamovidaonline.net/event/90426/"
     }
    ],
-   "proximos_partidos": [
-    {
-     "fecha": "2026-12-20T11:00:00",
-     "local": "Uruguay Montevideo",
-     "visita": "Potencia",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91537/"
-    },
-    {
-     "fecha": "2026-12-20T13:00:00",
-     "local": "Rocha",
-     "visita": "Mar de Fondo",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91540/"
-    },
-    {
-     "fecha": "2026-12-20T15:00:00",
-     "local": "Frontera Rivera",
-     "visita": "El Tanque Sisley",
-     "goles_local": null,
-     "goles_visita": null,
-     "jugado": false,
-     "link_fuente": "https://lamovidaonline.net/event/91543/"
-    }
-   ],
+   "proximos_partidos": [],
    "jugados": 14,
    "programados": 68,
    "calculada": true,
