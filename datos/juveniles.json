@@ -1,5 +1,3451 @@
 {
- "generado": "2027-01-02T00:56:54+00:00",
+ "generado": "2027-01-02T05:51:01+00:00",
  "credito": "Datos: La Movida Online (https://lamovidaonline.net)",
- "ligas": []
+ "ligas": [
+  {
+   "grupo": "juveniles",
+   "categoria": "sub19",
+   "torneo": "copa_oro",
+   "division": "B",
+   "serie": null,
+   "subdivision": "B1",
+   "fase": "Segunda fase",
+   "nombre": "B1 COPA DE ORO Sub19 Segunda Fase",
+   "titulo": "Sub 19 B1 · Copa de Oro · Segunda fase",
+   "titulo_categoria": "Sub 19",
+   "estado": "terminado",
+   "orden_categoria": 30,
+   "tabla": [
+    {
+     "equipo": "Salto",
+     "pj": 12,
+     "g": 9,
+     "e": 1,
+     "p": 2,
+     "gf": 30,
+     "gc": 11,
+     "dg": 19,
+     "pts": 28,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Miramar Misiones",
+       "marcador": "1-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Terremoto",
+       "marcador": "2-1",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "1-0",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "2-0",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "3-2",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Fénix",
+     "pj": 11,
+     "g": 7,
+     "e": 2,
+     "p": 2,
+     "gf": 23,
+     "gc": 9,
+     "dg": 14,
+     "pts": 23,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Progreso",
+       "marcador": "2-2",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "1-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Oriental",
+       "marcador": "2-1",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "8-0",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "0-2",
+       "fecha": "2026-11-21"
+      }
+     ]
+    },
+    {
+     "equipo": "Oriental",
+     "pj": 12,
+     "g": 7,
+     "e": 1,
+     "p": 4,
+     "gf": 23,
+     "gc": 19,
+     "dg": 4,
+     "pts": 22,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Terremoto",
+       "marcador": "2-1",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "4-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "1-2",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "E",
+       "rival": "Tacuarembó",
+       "marcador": "3-3",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-2",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Miramar Misiones",
+     "pj": 12,
+     "g": 6,
+     "e": 3,
+     "p": 3,
+     "gf": 18,
+     "gc": 8,
+     "dg": 10,
+     "pts": 21,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "0-1",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-2",
+       "fecha": "2026-11-02"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "0-1",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Terremoto",
+       "marcador": "1-0",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "4-0",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Progreso",
+     "pj": 11,
+     "g": 5,
+     "e": 5,
+     "p": 1,
+     "gf": 31,
+     "gc": 18,
+     "dg": 13,
+     "pts": 20,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "La Luz",
+       "marcador": "3-3",
+       "fecha": "2026-10-10"
+      },
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "2-2",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-2",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "0-5",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "3-0",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Plaza Colonia",
+     "pj": 12,
+     "g": 6,
+     "e": 2,
+     "p": 4,
+     "gf": 24,
+     "gc": 12,
+     "dg": 12,
+     "pts": 20,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "Estudiantes del Plata",
+       "marcador": "1-2",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Miramar Misiones",
+       "marcador": "1-0",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Progreso",
+       "marcador": "5-0",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-2",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Terremoto",
+     "pj": 12,
+     "g": 6,
+     "e": 2,
+     "p": 4,
+     "gf": 15,
+     "gc": 12,
+     "dg": 3,
+     "pts": 20,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "2-1",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "1-2",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "2-1",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "0-1",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "2-0",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Cerrito",
+     "pj": 11,
+     "g": 5,
+     "e": 1,
+     "p": 5,
+     "gf": 25,
+     "gc": 21,
+     "dg": 4,
+     "pts": 16,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "0-3",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "2-3",
+       "fecha": "2026-11-02"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "1-2",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "2-1",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "6-2",
+       "fecha": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "equipo": "Durazno F.C.",
+     "pj": 12,
+     "g": 4,
+     "e": 3,
+     "p": 5,
+     "gf": 19,
+     "gc": 15,
+     "dg": 4,
+     "pts": 15,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "1-2",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "0-1",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "4-1",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-0",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "0-3",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "La Luz",
+     "pj": 12,
+     "g": 4,
+     "e": 1,
+     "p": 7,
+     "gf": 17,
+     "gc": 22,
+     "dg": -5,
+     "pts": 13,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-4",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "3-0",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "0-1",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Cerrito",
+       "marcador": "1-2",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "0-4",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Tacuarembó",
+     "pj": 11,
+     "g": 2,
+     "e": 1,
+     "p": 8,
+     "gf": 17,
+     "gc": 33,
+     "dg": -16,
+     "pts": 7,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-2",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "1-4",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "E",
+       "rival": "Oriental",
+       "marcador": "3-3",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "1-3",
+       "fecha": "2026-11-20"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "2-3",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Estudiantes del Plata",
+     "pj": 12,
+     "g": 2,
+     "e": 0,
+     "p": 10,
+     "gf": 12,
+     "gc": 41,
+     "dg": -29,
+     "pts": 6,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "2-4",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "2-1",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "2-4",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "0-4",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "2-4",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Atenas",
+     "pj": 12,
+     "g": 1,
+     "e": 2,
+     "p": 9,
+     "gf": 8,
+     "gc": 41,
+     "dg": -33,
+     "pts": 5,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "1-2",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "0-3",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "0-8",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "3-1",
+       "fecha": "2026-11-20"
+      },
+      {
+       "r": "D",
+       "rival": "Cerrito",
+       "marcador": "2-6",
+       "fecha": "2026-11-24"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-11-28T11:00:00",
+     "local": "Tacuarembó",
+     "visita": "Salto",
+     "goles_local": 2,
+     "goles_visita": 3,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92895/"
+    },
+    {
+     "fecha": "2026-11-28T11:00:00",
+     "local": "Terremoto",
+     "visita": "Plaza Colonia",
+     "goles_local": 2,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92886/"
+    },
+    {
+     "fecha": "2026-11-28T09:00:00",
+     "local": "Progreso",
+     "visita": "Durazno F.C.",
+     "goles_local": 3,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92901/"
+    },
+    {
+     "fecha": "2026-11-28T09:00:00",
+     "local": "Estudiantes del Plata",
+     "visita": "Oriental",
+     "goles_local": 2,
+     "goles_visita": 4,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92898/"
+    },
+    {
+     "fecha": "2026-11-28T09:00:00",
+     "local": "La Luz",
+     "visita": "Miramar Misiones",
+     "goles_local": 0,
+     "goles_visita": 4,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92889/"
+    },
+    {
+     "fecha": "2026-11-24T10:00:00",
+     "local": "Cerrito",
+     "visita": "Atenas",
+     "goles_local": 6,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/87841/"
+    },
+    {
+     "fecha": "2026-11-22T20:00:00",
+     "local": "Miramar Misiones",
+     "visita": "Terremoto",
+     "goles_local": 1,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92487/"
+    },
+    {
+     "fecha": "2026-11-21T11:00:00",
+     "local": "Salto",
+     "visita": "Fénix",
+     "goles_local": 2,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92481/"
+    },
+    {
+     "fecha": "2026-11-21T10:00:00",
+     "local": "Plaza Colonia",
+     "visita": "Progreso",
+     "goles_local": 5,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92472/"
+    },
+    {
+     "fecha": "2026-11-21T09:00:00",
+     "local": "Cerrito",
+     "visita": "La Luz",
+     "goles_local": 2,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92484/"
+    },
+    {
+     "fecha": "2026-11-21T09:00:00",
+     "local": "Durazno F.C.",
+     "visita": "Estudiantes del Plata",
+     "goles_local": 4,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92475/"
+    },
+    {
+     "fecha": "2026-11-20T09:00:00",
+     "local": "Atenas",
+     "visita": "Tacuarembó",
+     "goles_local": 3,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92478/"
+    }
+   ],
+   "proximos_partidos": [],
+   "jugados": 76,
+   "programados": 78,
+   "id": 706
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub17",
+   "torneo": "copa_oro",
+   "division": "B",
+   "serie": null,
+   "subdivision": "B1",
+   "fase": "Segunda fase",
+   "nombre": "B1 COPA DE ORO Sub17 Segunda Fase",
+   "titulo": "Sub 17 B1 · Copa de Oro · Segunda fase",
+   "titulo_categoria": "Sub 17",
+   "estado": "terminado",
+   "orden_categoria": 40,
+   "tabla": [
+    {
+     "equipo": "Terremoto",
+     "pj": 12,
+     "g": 10,
+     "e": 0,
+     "p": 2,
+     "gf": 42,
+     "gc": 5,
+     "dg": 37,
+     "pts": 30,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "7-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "1-0",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-0",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "1-2",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "2-1",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Fénix",
+     "pj": 11,
+     "g": 9,
+     "e": 1,
+     "p": 1,
+     "gf": 25,
+     "gc": 10,
+     "dg": 15,
+     "pts": 28,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Progreso",
+       "marcador": "0-0",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "2-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "1-3",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "3-1",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "3-2",
+       "fecha": "2026-11-21"
+      }
+     ]
+    },
+    {
+     "equipo": "Durazno F.C.",
+     "pj": 12,
+     "g": 9,
+     "e": 1,
+     "p": 2,
+     "gf": 22,
+     "gc": 9,
+     "dg": 13,
+     "pts": 28,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "2-1",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "0-2",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "3-0",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "2-1",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "E",
+       "rival": "Progreso",
+       "marcador": "0-0",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Oriental",
+     "pj": 12,
+     "g": 7,
+     "e": 2,
+     "p": 3,
+     "gf": 24,
+     "gc": 7,
+     "dg": 17,
+     "pts": 23,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Cerrito",
+       "marcador": "1-1",
+       "fecha": "2026-10-21"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "1-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "3-1",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "5-0",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "3-0",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Miramar Misiones",
+     "pj": 12,
+     "g": 7,
+     "e": 2,
+     "p": 3,
+     "gf": 21,
+     "gc": 11,
+     "dg": 10,
+     "pts": 23,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "3-0",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "1-0",
+       "fecha": "2026-11-02"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "3-1",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Terremoto",
+       "marcador": "2-1",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "2-3",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Plaza Colonia",
+     "pj": 12,
+     "g": 5,
+     "e": 2,
+     "p": 5,
+     "gf": 30,
+     "gc": 17,
+     "dg": 13,
+     "pts": 17,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Cerrito",
+       "marcador": "1-3",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "3-0",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "1-3",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Progreso",
+       "marcador": "6-2",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "1-2",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "La Luz",
+     "pj": 12,
+     "g": 5,
+     "e": 1,
+     "p": 6,
+     "gf": 17,
+     "gc": 21,
+     "dg": -4,
+     "pts": 16,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-1",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "3-0",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "E",
+       "rival": "Salto",
+       "marcador": "0-0",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "2-0",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Miramar Misiones",
+       "marcador": "3-2",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Cerrito",
+     "pj": 11,
+     "g": 4,
+     "e": 2,
+     "p": 5,
+     "gf": 10,
+     "gc": 13,
+     "dg": -3,
+     "pts": 14,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "3-1",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "0-1",
+       "fecha": "2026-11-02"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-3",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "0-2",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "2-3",
+       "fecha": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "equipo": "Progreso",
+     "pj": 11,
+     "g": 3,
+     "e": 3,
+     "p": 5,
+     "gf": 13,
+     "gc": 14,
+     "dg": -1,
+     "pts": 12,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "1-0",
+       "fecha": "2026-10-10"
+      },
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "0-0",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-1",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "2-6",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "E",
+       "rival": "Durazno F.C.",
+       "marcador": "0-0",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Salto",
+     "pj": 12,
+     "g": 1,
+     "e": 6,
+     "p": 5,
+     "gf": 10,
+     "gc": 16,
+     "dg": -6,
+     "pts": 9,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "0-3",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-1",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "E",
+       "rival": "La Luz",
+       "marcador": "0-0",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "2-3",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "3-0",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Atenas",
+     "pj": 12,
+     "g": 2,
+     "e": 2,
+     "p": 8,
+     "gf": 10,
+     "gc": 38,
+     "dg": -28,
+     "pts": 8,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-7",
+       "fecha": "2026-10-24"
+      },
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "0-3",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "1-3",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "4-1",
+       "fecha": "2026-11-20"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-2",
+       "fecha": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "equipo": "Estudiantes del Plata",
+     "pj": 12,
+     "g": 1,
+     "e": 3,
+     "p": 8,
+     "gf": 11,
+     "gc": 34,
+     "dg": -23,
+     "pts": 6,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Tacuarembó",
+       "marcador": "1-1",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "0-3",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "1-4",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "1-2",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-3",
+       "fecha": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "equipo": "Tacuarembó",
+     "pj": 11,
+     "g": 0,
+     "e": 1,
+     "p": 10,
+     "gf": 6,
+     "gc": 46,
+     "dg": -40,
+     "pts": 1,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Estudiantes del Plata",
+       "marcador": "1-1",
+       "fecha": "2026-10-17"
+      },
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "0-3",
+       "fecha": "2026-10-31"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-5",
+       "fecha": "2026-11-14"
+      },
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "1-4",
+       "fecha": "2026-11-20"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "0-3",
+       "fecha": "2026-11-28"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-11-28T13:00:00",
+     "local": "Tacuarembó",
+     "visita": "Salto",
+     "goles_local": 0,
+     "goles_visita": 3,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92914/"
+    },
+    {
+     "fecha": "2026-11-28T13:00:00",
+     "local": "Terremoto",
+     "visita": "Plaza Colonia",
+     "goles_local": 2,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92905/"
+    },
+    {
+     "fecha": "2026-11-28T11:00:00",
+     "local": "Progreso",
+     "visita": "Durazno F.C.",
+     "goles_local": 0,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92920/"
+    },
+    {
+     "fecha": "2026-11-28T11:00:00",
+     "local": "Estudiantes del Plata",
+     "visita": "Oriental",
+     "goles_local": 0,
+     "goles_visita": 3,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92917/"
+    },
+    {
+     "fecha": "2026-11-28T11:00:00",
+     "local": "La Luz",
+     "visita": "Miramar Misiones",
+     "goles_local": 3,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92908/"
+    },
+    {
+     "fecha": "2026-11-24T12:00:00",
+     "local": "Cerrito",
+     "visita": "Atenas",
+     "goles_local": 2,
+     "goles_visita": 3,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/88115/"
+    },
+    {
+     "fecha": "2026-11-22T18:00:00",
+     "local": "Miramar Misiones",
+     "visita": "Terremoto",
+     "goles_local": 2,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92506/"
+    },
+    {
+     "fecha": "2026-11-21T13:00:00",
+     "local": "Salto",
+     "visita": "Fénix",
+     "goles_local": 2,
+     "goles_visita": 3,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92500/"
+    },
+    {
+     "fecha": "2026-11-21T12:00:00",
+     "local": "Plaza Colonia",
+     "visita": "Progreso",
+     "goles_local": 6,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92491/"
+    },
+    {
+     "fecha": "2026-11-21T11:00:00",
+     "local": "Cerrito",
+     "visita": "La Luz",
+     "goles_local": 0,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92503/"
+    },
+    {
+     "fecha": "2026-11-21T11:00:00",
+     "local": "Durazno F.C.",
+     "visita": "Estudiantes del Plata",
+     "goles_local": 2,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92494/"
+    },
+    {
+     "fecha": "2026-11-20T11:00:00",
+     "local": "Atenas",
+     "visita": "Tacuarembó",
+     "goles_local": 4,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92497/"
+    }
+   ],
+   "proximos_partidos": [],
+   "jugados": 76,
+   "programados": 78,
+   "id": 705
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub16",
+   "torneo": "copa_oro",
+   "division": "B",
+   "serie": null,
+   "subdivision": "B1",
+   "fase": "Segunda fase",
+   "nombre": "B1 COPA DE ORO Sub16 Segunda Fase",
+   "titulo": "Sub 16 B1 · Copa de Oro · Segunda fase",
+   "titulo_categoria": "Sub 16",
+   "estado": "terminado",
+   "orden_categoria": 50,
+   "tabla": [
+    {
+     "equipo": "Progreso",
+     "pj": 12,
+     "g": 9,
+     "e": 2,
+     "p": 1,
+     "gf": 27,
+     "gc": 11,
+     "dg": 16,
+     "pts": 29,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "2-2",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "2-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "3-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "2-0",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "2-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Plaza Colonia",
+     "pj": 12,
+     "g": 9,
+     "e": 1,
+     "p": 2,
+     "gf": 32,
+     "gc": 12,
+     "dg": 20,
+     "pts": 28,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "3-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Miramar Misiones",
+       "marcador": "3-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "0-2",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Terremoto",
+       "marcador": "2-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Miramar Misiones",
+     "pj": 12,
+     "g": 8,
+     "e": 2,
+     "p": 2,
+     "gf": 21,
+     "gc": 10,
+     "dg": 11,
+     "pts": 26,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "1-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "0-3",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "E",
+       "rival": "Terremoto",
+       "marcador": "1-1",
+       "fecha": "2026-11-23"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "3-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "La Luz",
+     "pj": 12,
+     "g": 6,
+     "e": 1,
+     "p": 5,
+     "gf": 32,
+     "gc": 20,
+     "dg": 12,
+     "pts": 19,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Oriental",
+       "marcador": "2-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "1-2",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "2-3",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "4-0",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "1-3",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Salto",
+     "pj": 12,
+     "g": 6,
+     "e": 1,
+     "p": 5,
+     "gf": 22,
+     "gc": 17,
+     "dg": 5,
+     "pts": 19,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "1-2",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "3-1",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "3-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "1-1",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "3-0",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Durazno F.C.",
+     "pj": 12,
+     "g": 5,
+     "e": 2,
+     "p": 5,
+     "gf": 22,
+     "gc": 19,
+     "dg": 3,
+     "pts": 17,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "1-3",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "1-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "1-2",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "5-2",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "1-2",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Fénix",
+     "pj": 12,
+     "g": 3,
+     "e": 6,
+     "p": 3,
+     "gf": 16,
+     "gc": 12,
+     "dg": 4,
+     "pts": 15,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Durazno F.C.",
+       "marcador": "1-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "E",
+       "rival": "Oriental",
+       "marcador": "1-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "4-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "E",
+       "rival": "Salto",
+       "marcador": "1-1",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Cerrito",
+       "marcador": "0-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Terremoto",
+     "pj": 12,
+     "g": 3,
+     "e": 6,
+     "p": 3,
+     "gf": 17,
+     "gc": 16,
+     "dg": 1,
+     "pts": 15,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "1-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "2-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "E",
+       "rival": "Cerrito",
+       "marcador": "2-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "E",
+       "rival": "Miramar Misiones",
+       "marcador": "1-1",
+       "fecha": "2026-11-23"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "1-2",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Cerrito",
+     "pj": 12,
+     "g": 4,
+     "e": 3,
+     "p": 5,
+     "gf": 17,
+     "gc": 26,
+     "dg": -9,
+     "pts": 15,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "0-3",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "E",
+       "rival": "Terremoto",
+       "marcador": "2-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "0-4",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "2-0",
+       "fecha": "2026-11-26"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "1-0",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Oriental",
+     "pj": 12,
+     "g": 3,
+     "e": 3,
+     "p": 6,
+     "gf": 14,
+     "gc": 16,
+     "dg": -2,
+     "pts": 12,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Terremoto",
+       "marcador": "0-0",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "1-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "1-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "4-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-0",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Tacuarembó",
+     "pj": 12,
+     "g": 3,
+     "e": 2,
+     "p": 7,
+     "gf": 18,
+     "gc": 32,
+     "dg": -14,
+     "pts": 11,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "1-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "2-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "1-4",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "4-1",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "0-3",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Atenas",
+     "pj": 12,
+     "g": 3,
+     "e": 1,
+     "p": 8,
+     "gf": 12,
+     "gc": 31,
+     "dg": -19,
+     "pts": 10,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "2-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "1-3",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "0-4",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "1-4",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Cerrito",
+       "marcador": "0-2",
+       "fecha": "2026-11-26"
+      }
+     ]
+    },
+    {
+     "equipo": "Estudiantes del Plata",
+     "pj": 12,
+     "g": 0,
+     "e": 2,
+     "p": 10,
+     "gf": 9,
+     "gc": 37,
+     "dg": -28,
+     "pts": 2,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "1-3",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "1-3",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "0-3",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "2-5",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-4",
+       "fecha": "2026-11-29"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-11-29T11:00:00",
+     "local": "Durazno F.C.",
+     "visita": "Progreso",
+     "goles_local": 1,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92939/"
+    },
+    {
+     "fecha": "2026-11-29T11:00:00",
+     "local": "Salto",
+     "visita": "Tacuarembó",
+     "goles_local": 3,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92933/"
+    },
+    {
+     "fecha": "2026-11-29T11:00:00",
+     "local": "Plaza Colonia",
+     "visita": "Terremoto",
+     "goles_local": 2,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92924/"
+    },
+    {
+     "fecha": "2026-11-29T09:00:00",
+     "local": "Oriental",
+     "visita": "Estudiantes del Plata",
+     "goles_local": 4,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92936/"
+    },
+    {
+     "fecha": "2026-11-29T09:00:00",
+     "local": "Cerrito",
+     "visita": "Fénix",
+     "goles_local": 1,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92930/"
+    },
+    {
+     "fecha": "2026-11-29T09:00:00",
+     "local": "Miramar Misiones",
+     "visita": "La Luz",
+     "goles_local": 3,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92927/"
+    },
+    {
+     "fecha": "2026-11-26T09:00:00",
+     "local": "Atenas",
+     "visita": "Cerrito",
+     "goles_local": 0,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/88389/"
+    },
+    {
+     "fecha": "2026-11-23T19:30:00",
+     "local": "Terremoto",
+     "visita": "Miramar Misiones",
+     "goles_local": 1,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92525/"
+    },
+    {
+     "fecha": "2026-11-22T11:00:00",
+     "local": "Fénix",
+     "visita": "Salto",
+     "goles_local": 1,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92519/"
+    },
+    {
+     "fecha": "2026-11-22T09:00:00",
+     "local": "La Luz",
+     "visita": "Cerrito",
+     "goles_local": 4,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92522/"
+    },
+    {
+     "fecha": "2026-11-22T09:00:00",
+     "local": "Estudiantes del Plata",
+     "visita": "Durazno F.C.",
+     "goles_local": 2,
+     "goles_visita": 5,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92513/"
+    },
+    {
+     "fecha": "2026-11-21T10:00:00",
+     "local": "Progreso",
+     "visita": "Plaza Colonia",
+     "goles_local": 2,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92510/"
+    }
+   ],
+   "proximos_partidos": [],
+   "jugados": 78,
+   "programados": 91,
+   "id": 704
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub15",
+   "torneo": "copa_oro",
+   "division": "B",
+   "serie": null,
+   "subdivision": "B1",
+   "fase": "Segunda fase",
+   "nombre": "B1 COPA DE ORO Sub15 Segunda Fase",
+   "titulo": "Sub 15 B1 · Copa de Oro · Segunda fase",
+   "titulo_categoria": "Sub 15",
+   "estado": "terminado",
+   "orden_categoria": 60,
+   "tabla": [
+    {
+     "equipo": "Terremoto",
+     "pj": 12,
+     "g": 10,
+     "e": 2,
+     "p": 0,
+     "gf": 40,
+     "gc": 8,
+     "dg": 32,
+     "pts": 32,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "4-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "1-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "8-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Miramar Misiones",
+       "marcador": "2-0",
+       "fecha": "2026-11-23"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "7-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Fénix",
+     "pj": 12,
+     "g": 7,
+     "e": 4,
+     "p": 1,
+     "gf": 34,
+     "gc": 12,
+     "dg": 22,
+     "pts": 25,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "1-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Oriental",
+       "marcador": "1-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "6-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "1-0",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "10-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Miramar Misiones",
+     "pj": 12,
+     "g": 7,
+     "e": 3,
+     "p": 2,
+     "gf": 29,
+     "gc": 13,
+     "dg": 16,
+     "pts": 24,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Salto",
+       "marcador": "2-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "1-3",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-2",
+       "fecha": "2026-11-23"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "3-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Salto",
+     "pj": 12,
+     "g": 7,
+     "e": 1,
+     "p": 4,
+     "gf": 29,
+     "gc": 12,
+     "dg": 17,
+     "pts": 22,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "2-1",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "3-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "0-1",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "4-0",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Progreso",
+     "pj": 12,
+     "g": 6,
+     "e": 3,
+     "p": 3,
+     "gf": 21,
+     "gc": 13,
+     "dg": 8,
+     "pts": 21,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "1-1",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "2-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "2-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "4-1",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "4-0",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Oriental",
+     "pj": 12,
+     "g": 5,
+     "e": 4,
+     "p": 3,
+     "gf": 33,
+     "gc": 12,
+     "dg": 21,
+     "pts": 19,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-2",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "2-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "0-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "7-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "11-0",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Plaza Colonia",
+     "pj": 12,
+     "g": 6,
+     "e": 0,
+     "p": 6,
+     "gf": 31,
+     "gc": 26,
+     "dg": 5,
+     "pts": 18,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "5-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "9-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Miramar Misiones",
+       "marcador": "3-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "1-4",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "1-7",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "La Luz",
+     "pj": 12,
+     "g": 5,
+     "e": 2,
+     "p": 5,
+     "gf": 18,
+     "gc": 23,
+     "dg": -5,
+     "pts": 17,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "0-3",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "2-3",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-1",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "1-3",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Durazno F.C.",
+     "pj": 12,
+     "g": 3,
+     "e": 3,
+     "p": 6,
+     "gf": 16,
+     "gc": 18,
+     "dg": -2,
+     "pts": 12,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "0-1",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "0-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "2-3",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "5-0",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "0-4",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Atenas",
+     "pj": 12,
+     "g": 4,
+     "e": 0,
+     "p": 8,
+     "gf": 23,
+     "gc": 30,
+     "dg": -7,
+     "pts": 12,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "3-0",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "1-2",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "2-6",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "2-5",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-0",
+       "fecha": "2026-11-26"
+      }
+     ]
+    },
+    {
+     "equipo": "Tacuarembó",
+     "pj": 12,
+     "g": 3,
+     "e": 1,
+     "p": 8,
+     "gf": 15,
+     "gc": 39,
+     "dg": -24,
+     "pts": 10,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "0-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "3-2",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-7",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "5-2",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "0-4",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Cerrito",
+     "pj": 12,
+     "g": 2,
+     "e": 2,
+     "p": 8,
+     "gf": 15,
+     "gc": 47,
+     "dg": -32,
+     "pts": 8,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "0-3",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "1-8",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "La Luz",
+       "marcador": "1-3",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "0-3",
+       "fecha": "2026-11-26"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "1-10",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Estudiantes del Plata",
+     "pj": 12,
+     "g": 0,
+     "e": 1,
+     "p": 11,
+     "gf": 5,
+     "gc": 56,
+     "dg": -51,
+     "pts": 1,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "0-1",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "0-9",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "1-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "0-5",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Oriental",
+       "marcador": "0-11",
+       "fecha": "2026-11-29"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-11-29T13:00:00",
+     "local": "Salto",
+     "visita": "Tacuarembó",
+     "goles_local": 4,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92952/"
+    },
+    {
+     "fecha": "2026-11-29T13:00:00",
+     "local": "Plaza Colonia",
+     "visita": "Terremoto",
+     "goles_local": 1,
+     "goles_visita": 7,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92943/"
+    },
+    {
+     "fecha": "2026-11-29T11:00:00",
+     "local": "Oriental",
+     "visita": "Estudiantes del Plata",
+     "goles_local": 11,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92955/"
+    },
+    {
+     "fecha": "2026-11-29T11:00:00",
+     "local": "Cerrito",
+     "visita": "Fénix",
+     "goles_local": 1,
+     "goles_visita": 10,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92949/"
+    },
+    {
+     "fecha": "2026-11-29T11:00:00",
+     "local": "Miramar Misiones",
+     "visita": "La Luz",
+     "goles_local": 3,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92946/"
+    },
+    {
+     "fecha": "2026-11-29T09:00:00",
+     "local": "Durazno F.C.",
+     "visita": "Progreso",
+     "goles_local": 0,
+     "goles_visita": 4,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92958/"
+    },
+    {
+     "fecha": "2026-11-26T11:00:00",
+     "local": "Atenas",
+     "visita": "Cerrito",
+     "goles_local": 3,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/88676/"
+    },
+    {
+     "fecha": "2026-11-23T17:30:00",
+     "local": "Terremoto",
+     "visita": "Miramar Misiones",
+     "goles_local": 2,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92544/"
+    },
+    {
+     "fecha": "2026-11-22T13:00:00",
+     "local": "Fénix",
+     "visita": "Salto",
+     "goles_local": 1,
+     "goles_visita": 0,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92538/"
+    },
+    {
+     "fecha": "2026-11-22T11:00:00",
+     "local": "La Luz",
+     "visita": "Cerrito",
+     "goles_local": 3,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92541/"
+    },
+    {
+     "fecha": "2026-11-22T11:00:00",
+     "local": "Estudiantes del Plata",
+     "visita": "Durazno F.C.",
+     "goles_local": 0,
+     "goles_visita": 5,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92532/"
+    },
+    {
+     "fecha": "2026-11-21T12:00:00",
+     "local": "Progreso",
+     "visita": "Plaza Colonia",
+     "goles_local": 4,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92529/"
+    }
+   ],
+   "proximos_partidos": [],
+   "jugados": 78,
+   "programados": 78,
+   "id": 703
+  },
+  {
+   "grupo": "juveniles",
+   "categoria": "sub14",
+   "torneo": "copa_oro",
+   "division": "B",
+   "serie": null,
+   "subdivision": "B1",
+   "fase": "Segunda fase",
+   "nombre": "B1 COPA DE ORO Sub14 Segunda Fase",
+   "titulo": "Sub 14 B1 · Copa de Oro · Segunda fase",
+   "titulo_categoria": "Sub 14",
+   "estado": "terminado",
+   "orden_categoria": 70,
+   "tabla": [
+    {
+     "equipo": "Salto",
+     "pj": 11,
+     "g": 10,
+     "e": 1,
+     "p": 0,
+     "gf": 40,
+     "gc": 8,
+     "dg": 32,
+     "pts": 31,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Miramar Misiones",
+       "marcador": "3-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Terremoto",
+       "marcador": "2-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "E",
+       "rival": "Atenas",
+       "marcador": "2-2",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "6-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "4-1",
+       "fecha": "2026-11-22"
+      }
+     ]
+    },
+    {
+     "equipo": "Tacuarembó",
+     "pj": 11,
+     "g": 8,
+     "e": 1,
+     "p": 2,
+     "gf": 37,
+     "gc": 16,
+     "dg": 21,
+     "pts": 25,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "5-2",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "V",
+       "rival": "Progreso",
+       "marcador": "2-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "E",
+       "rival": "Durazno F.C.",
+       "marcador": "2-2",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Oriental",
+       "marcador": "6-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Atenas",
+       "marcador": "3-4",
+       "fecha": "2026-11-21"
+      }
+     ]
+    },
+    {
+     "equipo": "Miramar Misiones",
+     "pj": 12,
+     "g": 8,
+     "e": 1,
+     "p": 3,
+     "gf": 26,
+     "gc": 15,
+     "dg": 11,
+     "pts": 25,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "1-3",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "4-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Plaza Colonia",
+       "marcador": "2-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Terremoto",
+       "marcador": "2-0",
+       "fecha": "2026-11-23"
+      },
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "4-2",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Terremoto",
+     "pj": 11,
+     "g": 7,
+     "e": 1,
+     "p": 3,
+     "gf": 32,
+     "gc": 13,
+     "dg": 19,
+     "pts": 22,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "Oriental",
+       "marcador": "1-0",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "4-0",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "1-2",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "6-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "0-2",
+       "fecha": "2026-11-23"
+      }
+     ]
+    },
+    {
+     "equipo": "Durazno F.C.",
+     "pj": 12,
+     "g": 5,
+     "e": 4,
+     "p": 3,
+     "gf": 23,
+     "gc": 23,
+     "dg": 0,
+     "pts": 19,
+     "forma": [
+      {
+       "r": "V",
+       "rival": "La Luz",
+       "marcador": "3-1",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "V",
+       "rival": "Fénix",
+       "marcador": "2-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "E",
+       "rival": "Tacuarembó",
+       "marcador": "2-2",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-2",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "1-2",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Progreso",
+     "pj": 12,
+     "g": 5,
+     "e": 3,
+     "p": 4,
+     "gf": 20,
+     "gc": 15,
+     "dg": 5,
+     "pts": 18,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "0-0",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "0-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "4-0",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "1-3",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "V",
+       "rival": "Durazno F.C.",
+       "marcador": "2-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Fénix",
+     "pj": 12,
+     "g": 5,
+     "e": 3,
+     "p": 4,
+     "gf": 19,
+     "gc": 17,
+     "dg": 2,
+     "pts": 18,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "1-2",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "E",
+       "rival": "Oriental",
+       "marcador": "1-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "2-1",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "1-4",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "3-2",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Plaza Colonia",
+     "pj": 11,
+     "g": 5,
+     "e": 1,
+     "p": 5,
+     "gf": 22,
+     "gc": 17,
+     "dg": 5,
+     "pts": 16,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "2-3",
+       "fecha": "2026-10-11"
+      },
+      {
+       "r": "V",
+       "rival": "Cerrito",
+       "marcador": "4-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "V",
+       "rival": "Estudiantes del Plata",
+       "marcador": "3-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "1-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Progreso",
+       "marcador": "3-1",
+       "fecha": "2026-11-21"
+      }
+     ]
+    },
+    {
+     "equipo": "Atenas",
+     "pj": 12,
+     "g": 3,
+     "e": 4,
+     "p": 5,
+     "gf": 19,
+     "gc": 28,
+     "dg": -9,
+     "pts": 13,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "La Luz",
+       "marcador": "1-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "E",
+       "rival": "Salto",
+       "marcador": "2-2",
+       "fecha": "2026-11-08"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "1-2",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "V",
+       "rival": "Tacuarembó",
+       "marcador": "4-3",
+       "fecha": "2026-11-21"
+      },
+      {
+       "r": "D",
+       "rival": "Cerrito",
+       "marcador": "1-4",
+       "fecha": "2026-11-26"
+      }
+     ]
+    },
+    {
+     "equipo": "Cerrito",
+     "pj": 12,
+     "g": 3,
+     "e": 1,
+     "p": 8,
+     "gf": 19,
+     "gc": 34,
+     "dg": -15,
+     "pts": 10,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "1-4",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "1-6",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "E",
+       "rival": "La Luz",
+       "marcador": "2-2",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Atenas",
+       "marcador": "4-1",
+       "fecha": "2026-11-26"
+      },
+      {
+       "r": "D",
+       "rival": "Fénix",
+       "marcador": "2-3",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Oriental",
+     "pj": 12,
+     "g": 1,
+     "e": 5,
+     "p": 6,
+     "gf": 8,
+     "gc": 25,
+     "dg": -17,
+     "pts": 8,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Terremoto",
+       "marcador": "0-1",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "E",
+       "rival": "La Luz",
+       "marcador": "1-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "E",
+       "rival": "Fénix",
+       "marcador": "1-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "0-6",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Estudiantes del Plata",
+       "marcador": "0-1",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "La Luz",
+     "pj": 12,
+     "g": 1,
+     "e": 3,
+     "p": 8,
+     "gf": 14,
+     "gc": 32,
+     "dg": -18,
+     "pts": 6,
+     "forma": [
+      {
+       "r": "E",
+       "rival": "Oriental",
+       "marcador": "1-1",
+       "fecha": "2026-10-25"
+      },
+      {
+       "r": "E",
+       "rival": "Atenas",
+       "marcador": "1-1",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Salto",
+       "marcador": "0-6",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "E",
+       "rival": "Cerrito",
+       "marcador": "2-2",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "D",
+       "rival": "Miramar Misiones",
+       "marcador": "2-4",
+       "fecha": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "equipo": "Estudiantes del Plata",
+     "pj": 12,
+     "g": 1,
+     "e": 0,
+     "p": 11,
+     "gf": 6,
+     "gc": 42,
+     "dg": -36,
+     "pts": 3,
+     "forma": [
+      {
+       "r": "D",
+       "rival": "Tacuarembó",
+       "marcador": "2-5",
+       "fecha": "2026-10-18"
+      },
+      {
+       "r": "D",
+       "rival": "Plaza Colonia",
+       "marcador": "1-3",
+       "fecha": "2026-11-01"
+      },
+      {
+       "r": "D",
+       "rival": "Progreso",
+       "marcador": "0-4",
+       "fecha": "2026-11-15"
+      },
+      {
+       "r": "D",
+       "rival": "Durazno F.C.",
+       "marcador": "2-4",
+       "fecha": "2026-11-22"
+      },
+      {
+       "r": "V",
+       "rival": "Oriental",
+       "marcador": "1-0",
+       "fecha": "2026-11-29"
+      }
+     ]
+    }
+   ],
+   "ultimos_resultados": [
+    {
+     "fecha": "2026-11-29T13:00:00",
+     "local": "Durazno F.C.",
+     "visita": "Progreso",
+     "goles_local": 1,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92977/"
+    },
+    {
+     "fecha": "2026-11-29T13:00:00",
+     "local": "Oriental",
+     "visita": "Estudiantes del Plata",
+     "goles_local": 0,
+     "goles_visita": 1,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92974/"
+    },
+    {
+     "fecha": "2026-11-29T13:00:00",
+     "local": "Cerrito",
+     "visita": "Fénix",
+     "goles_local": 2,
+     "goles_visita": 3,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92968/"
+    },
+    {
+     "fecha": "2026-11-29T13:00:00",
+     "local": "Miramar Misiones",
+     "visita": "La Luz",
+     "goles_local": 4,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92965/"
+    },
+    {
+     "fecha": "2026-11-26T13:00:00",
+     "local": "Atenas",
+     "visita": "Cerrito",
+     "goles_local": 1,
+     "goles_visita": 4,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/88950/"
+    },
+    {
+     "fecha": "2026-11-23T15:30:00",
+     "local": "Terremoto",
+     "visita": "Miramar Misiones",
+     "goles_local": 0,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92563/"
+    },
+    {
+     "fecha": "2026-11-22T15:00:00",
+     "local": "Fénix",
+     "visita": "Salto",
+     "goles_local": 1,
+     "goles_visita": 4,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92557/"
+    },
+    {
+     "fecha": "2026-11-22T13:00:00",
+     "local": "La Luz",
+     "visita": "Cerrito",
+     "goles_local": 2,
+     "goles_visita": 2,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92560/"
+    },
+    {
+     "fecha": "2026-11-22T13:00:00",
+     "local": "Estudiantes del Plata",
+     "visita": "Durazno F.C.",
+     "goles_local": 2,
+     "goles_visita": 4,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92551/"
+    },
+    {
+     "fecha": "2026-11-21T14:00:00",
+     "local": "Progreso",
+     "visita": "Plaza Colonia",
+     "goles_local": 1,
+     "goles_visita": 3,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92548/"
+    },
+    {
+     "fecha": "2026-11-21T13:00:00",
+     "local": "Tacuarembó",
+     "visita": "Atenas",
+     "goles_local": 3,
+     "goles_visita": 4,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92554/"
+    },
+    {
+     "fecha": "2026-11-15T16:00:00",
+     "local": "Cerrito",
+     "visita": "Terremoto",
+     "goles_local": 1,
+     "goles_visita": 6,
+     "jugado": true,
+     "link_fuente": "https://lamovidaonline.net/event/92111/"
+    }
+   ],
+   "proximos_partidos": [],
+   "jugados": 76,
+   "programados": 78,
+   "id": 702
+  }
+ ]
 }
